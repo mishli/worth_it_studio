@@ -1,0 +1,1666 @@
+[
+	{
+		"id": 1,
+		"title": "אני הדס ובחיים לא כתבתי בלוג",
+		"excerpt": "אני עוברת עכשיו משהו גדול ומשמעותי והבנתי כמה השפעה יכולה להיות לי רק מעצם העובדה שאני מרגישה בנוח לפתוח ולדבר על הדברים",
+		"content": "<h2 style=\"text-align: right\">נעים מאוד:) אני הדס, ובחיים לא כתבתי בלוג.</h2><p style=\"text-align: right\">אני עוברת עכשיו משהו גדול ומשמעותי בחיים שלי והבנתי כמה השפעה יכולה להיות לי רק מעצם העובדה שאני מרגישה בנוח לפתוח ולדבר על הדברים.</p><p style=\"text-align: right\">דברים שנחשבים לפעמים לרגישים ושנוגעים בכל כך הרבה א.נשים.</p><p style=\"text-align: right\">אני מקווה שחלק מההשפעה שלי תהיה לעזור לנו להרגיש שאנחנו לא לבד!</p><p style=\"text-align: right\">לכן החלטתי לנצל את הבמה ולכתוב את עצמי החוצה.</p><p style=\"text-align: right\"><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1677944579/106_A6613_ecdd2a42a1.jpg\" alt=\"106A6613.jpg\" width=\"3750\" height=\"2500\">צילום: מעיין סלע</p><h3 style=\"text-align: right\">אין אג׳נדה מסויימת.. אין נושא מוגדר.. יש אותי :)</h3><p style=\"text-align: right\">הדס, בת 34, תל אביבית במקור, אבל הרבה בטוחים שאני בכלל מאיזה מושב בצפון הארץ.</p><p style=\"text-align: right\">אני מאמנת כושר, שהמקצוע לגמריי בחר בי מתוך תחושת שליחות אדירה לעזור לא.נשים להתאהב בעצמם.</p><p style=\"text-align: right\">התמודדתי עם הפרעת אכילה, שמלווה אותי כך או אחרת במהלך החיים.</p><p style=\"text-align: right\">אני בהריון ראשון וחווה את כל מה שהתקופה המטורפת, מדהימה והמבלבלת הזו מביאה איתה.</p><p style=\"text-align: right\">אני בת זוג לדורון, הגבר הכי מדהים בעולם (סורי ליידיז.. נגעתי בשחור. נגעתי בלבן.) ואני ממש מודה על כך שאנחנו יחד כבר למעלה מעשור (!!)</p><p style=\"text-align: right\">ועוד כמה חודשים אהיה אמא (וואט דה פאק?!) ואין לדעת אילו תובנות והתמודדויות השלב הזה בחיים יביא איתו..</p><p style=\"text-align: right\">אז אני מניחה שכל הנושאים האלו יעמדו על הפרק ויהיו קשורים זה בזה.</p><p style=\"text-align: right\">בגדול אני ספר פתוח ואתם מוזמנים לקרוא!</p>",
+		"date": "2023-02-01",
+		"author": null,
+		"slug": "first-post",
+		"featured_image": {
+			"data": {
+				"id": 2,
+				"attributes": {
+					"name": "my-first-blog.jpg",
+					"alternativeText": null,
+					"caption": null,
+					"width": 1440,
+					"height": 1347,
+					"formats": {
+						"large": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677944428/large_my_first_blog_af4c34dae2.jpg",
+							"hash": "large_my_first_blog_af4c34dae2",
+							"mime": "image/jpeg",
+							"name": "large_my-first-blog.jpg",
+							"path": null,
+							"size": 137.68,
+							"width": 1000,
+							"height": 935,
+							"provider_metadata": {
+								"public_id": "large_my_first_blog_af4c34dae2",
+								"resource_type": "image"
+							}
+						},
+						"small": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677944428/small_my_first_blog_af4c34dae2.jpg",
+							"hash": "small_my_first_blog_af4c34dae2",
+							"mime": "image/jpeg",
+							"name": "small_my-first-blog.jpg",
+							"path": null,
+							"size": 41.73,
+							"width": 500,
+							"height": 468,
+							"provider_metadata": {
+								"public_id": "small_my_first_blog_af4c34dae2",
+								"resource_type": "image"
+							}
+						},
+						"medium": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677944428/medium_my_first_blog_af4c34dae2.jpg",
+							"hash": "medium_my_first_blog_af4c34dae2",
+							"mime": "image/jpeg",
+							"name": "medium_my-first-blog.jpg",
+							"path": null,
+							"size": 82.59,
+							"width": 750,
+							"height": 702,
+							"provider_metadata": {
+								"public_id": "medium_my_first_blog_af4c34dae2",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677944427/thumbnail_my_first_blog_af4c34dae2.jpg",
+							"hash": "thumbnail_my_first_blog_af4c34dae2",
+							"mime": "image/jpeg",
+							"name": "thumbnail_my-first-blog.jpg",
+							"path": null,
+							"size": 7.12,
+							"width": 167,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_my_first_blog_af4c34dae2",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "my_first_blog_af4c34dae2",
+					"ext": ".jpg",
+					"mime": "image/jpeg",
+					"size": 260.79,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677944428/my_first_blog_af4c34dae2.jpg",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "my_first_blog_af4c34dae2",
+						"resource_type": "image"
+					},
+					"createdAt": "2023-03-04T15:40:29.056Z",
+					"updatedAt": "2023-03-04T15:40:29.056Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 3,
+					"attributes": {
+						"name": "הפרעות אכילה",
+						"createdAt": "2023-03-04T15:50:28.732Z",
+						"updatedAt": "2023-03-04T15:57:33.307Z",
+						"publishedAt": "2023-03-04T15:57:33.302Z"
+					}
+				},
+				{
+					"id": 19,
+					"attributes": {
+						"name": "גוף ונפש",
+						"createdAt": "2023-03-05T05:37:57.568Z",
+						"updatedAt": "2023-03-05T05:38:29.665Z",
+						"publishedAt": "2023-03-05T05:38:29.660Z"
+					}
+				},
+				{
+					"id": 1,
+					"attributes": {
+						"name": "הריון",
+						"createdAt": "2023-03-04T15:49:17.564Z",
+						"updatedAt": "2023-03-04T15:57:42.832Z",
+						"publishedAt": "2023-03-04T15:57:42.827Z"
+					}
+				},
+				{
+					"id": 2,
+					"attributes": {
+						"name": "מערכות יחסים",
+						"createdAt": "2023-03-04T15:50:12.799Z",
+						"updatedAt": "2023-03-04T15:58:22.869Z",
+						"publishedAt": "2023-03-04T15:57:51.193Z"
+					}
+				},
+				{
+					"id": 5,
+					"attributes": {
+						"name": "כושר",
+						"createdAt": "2023-03-04T15:54:24.193Z",
+						"updatedAt": "2023-03-04T15:57:59.764Z",
+						"publishedAt": "2023-03-04T15:57:59.759Z"
+					}
+				},
+				{
+					"id": 4,
+					"attributes": {
+						"name": "לייף סטייל",
+						"createdAt": "2023-03-04T15:51:01.571Z",
+						"updatedAt": "2023-03-04T15:58:07.976Z",
+						"publishedAt": "2023-03-04T15:58:07.970Z"
+					}
+				}
+			]
+		}
+	},
+	{
+		"id": 2,
+		"title": "דימוי גוף בהריון - נעים להכיר",
+		"excerpt": "הגוף שלנו משתנה. ואין לנו שליטה על זה. הבטן גדלה, ולצד ההרגשה המדהימה והידיעה שבתוך הבטן הזו נמצא וגדל הדבר הכי מדהים שיהיה בחיים שלנו",
+		"content": "<h2 style=\"text-align: right\">אתחיל בזה שזה נושא לגיטימי להרגיש בו מבולבלת וחסרת ביטחון</h2><p style=\"text-align: right\">זה לרגע לא משנה או ממעיט מהפלא שאנחנו חוות ומהקסם של לייצר חיים.</p><p style=\"text-align: right\">לצערי, הרגשתי שכל החוסר ביטחון והרגשות המורכבים שמגיעים יחד עם השינוי הפיזי לא מקבלים התייחסות.. אישית, זה גרם לי להרגיש שאני לבד עם התחושות האלו.</p><p style=\"text-align: right\">אחרי שהצפתי את מה שאני חווה באינסטגרם, כמות ההודעות שקיבלתי מבנות ששותפות איתי לתחושה ושמבינות אותי היא באמת אדירה! ותודה על זה ❤️</p><p style=\"text-align: right\">אז כן. הריון הוא דבר מופלא, מבורך ומדהים! הוא מראה כמה אנחנו הנשים חזקות, פיזית ונפשית. הוא מרחיב לנו את הלב ומלמד אותנו שבאמת אין עלינו בעולם הזה!!</p><p style=\"text-align: right\">אבל. כמו כל דבר בחיים.. אין ״טוב״ בלי ״רע״, וכשאני אומרת ״רע״ אני מתכוונת למורכב.</p><p style=\"text-align: right\">אותי זה מפגיש עם כל השדים שכבר הייתי בטוחה שאני בטוב איתם, שחשבתי שהצלחנו להגיע לאישזהו סטטוס קוו. והנה הם מתעוררים להם ומחכים לי בכל מיני פינות בדרך.</p><p style=\"text-align: right\"><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1677996210/post_body_82bc0aafdd.png\" alt=\"post-body.png\" width=\"385\" height=\"545\"></p><h3 style=\"text-align: right\">הגוף שלנו משתנה. ואין לנו שליטה על זה</h3><p style=\"text-align: right\">הבטן גדלה, ולצד ההרגשה המדהימה והידיעה שבתוך הבטן הזו נמצא וגדל הדבר הכי מדהים שיהיה בחיים שלי ושל דורון. יחד עם הליטופים העדינים שאני מוצאת את עצמי מלטפת את הבטן במהלך היום ולפני שאני נרדמת.. בתקווה שהוא ירגיש אותי וכמה שאני מתרגשת להכיר אותו!</p><p style=\"text-align: right\">פתאום..</p><p style=\"text-align: right\">אני מנסה למצוא משהו ללבוש ולא מצליחה. וזה לא ״הלא מצליחה״ של פעם.. שאחרי 10 דק׳ אני לבושה פגז ומוכנה לקרוע את העיר.</p><h3 style=\"text-align: right\">אין. מה. ללבוש.</h3><p style=\"text-align: right\">כל הדברים שפעם נראו עלי טוב ועזרו לי להרגיש ביטחון גם ביום רע - ממש לא רלוונטים. לא יעלו עלי גם לא תמורת שלום.</p><p style=\"text-align: right\">הפנים יותר נפוחות, הזרועות גדלו..</p><p style=\"text-align: right\">ושתבינו, כל מנעד הרגשות הזה קורה בו״ז או בהפרש של כמה שניות בודדות!</p><p style=\"text-align: right\">והכל צף.. השנאה העצמית שהרגשתי עוד מהילדות ובעיקר בתחילת שנות ה-20 לחיי, את התקופה שהתחלתי להתמודד עם הפרעת האכילה, את ההרגשה של לא להרגיש בנוח בגוף שלי.</p><p style=\"text-align: right\">בהריון הגוף משתנה כל שבוע באופן קיצוני, פאק איט.. הוא משתנה בטירוף בערב לעומת הבוקר! עוד לא הספקתי להתרגל אליו ובום! אחרי כמה שעות הוא כבר משהו שונה לחלוטין! וואלה קשה להתרגל ולהרגיש בנוח במשהו שכל הזמן משתנה בקצב מסחרר.</p><p style=\"text-align: right\">ואז מגיעה בדיקה, שקיפות עורפית או סקירה כלשהי.. והכל טוב! הכל תקין! (טפו חמסה שום בצל).</p><p style=\"text-align: right\">ופתאום..</p><p style=\"text-align: right\">וואוו!!! כמה שאני אוהבת את הגוף שלי! כמה אני מעריכה אותו! איזה חזק הוא כמה מופלא! איך הוא מחזיק בגבורה ובגאון את ההריון הזה ואיך הוא שומר עלי ועל הפלא שגדל לי בבטן! ואני כל כך גאה בגוף הזה שלי!</p><p style=\"text-align: right\">ואז אני מצלמת אימון. ולא מצליחה למצוא זווית שאני אוהבת את מה שאני רואה. הכל נראה גדול יותר, נפוח, רחב יותר ולא מחמיא.. ממש לא מה שהתרגלתי אליו, לא מה שעבדתי עליו (עבודה פנימית לא פחות מאשר עבודה פיזית) כל כך הרבה שנים.</p><p style=\"text-align: right\">ופתאום.. הכל שוב צף.</p><p style=\"text-align: right\">מבולבלים? גם אנחנו! (ואני עוד מזל תאומים.. אז בכלל..)</p><p style=\"text-align: right\">והפואנטה.. היא שאין פואנטה.</p><p style=\"text-align: right\">הכל לגיטימי, לכל רגש יש מקום, כל אחת זה פוגש או נוגע בנקודה רגישה שונה.</p><p style=\"text-align: right\">יש מקום לאושר ולשמחה, כמו שיש מקום לתסכול.</p><p style=\"text-align: right\">אני עכשיו מתחילה לחקור ולהכיר את כל ה-50 (אלף) גוונים של אפור בסיפור הזה, אתן מוזמנות למסע הזה איתי.</p><p style=\"text-align: right\">ולזכור שאחנו לא לבד ❤️</p>",
+		"date": "2023-02-07",
+		"author": null,
+		"slug": "our-body-image-in-pregnancy",
+		"featured_image": {
+			"data": {
+				"id": 1,
+				"attributes": {
+					"name": "body-image-pregnancy.jpg",
+					"alternativeText": null,
+					"caption": null,
+					"width": 1920,
+					"height": 1440,
+					"formats": {
+						"large": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677943800/large_body_image_pregnancy_544cbe22c7.jpg",
+							"hash": "large_body_image_pregnancy_544cbe22c7",
+							"mime": "image/jpeg",
+							"name": "large_body-image-pregnancy.jpg",
+							"path": null,
+							"size": 48.96,
+							"width": 1000,
+							"height": 750,
+							"provider_metadata": {
+								"public_id": "large_body_image_pregnancy_544cbe22c7",
+								"resource_type": "image"
+							}
+						},
+						"small": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677943800/small_body_image_pregnancy_544cbe22c7.jpg",
+							"hash": "small_body_image_pregnancy_544cbe22c7",
+							"mime": "image/jpeg",
+							"name": "small_body-image-pregnancy.jpg",
+							"path": null,
+							"size": 14.2,
+							"width": 500,
+							"height": 375,
+							"provider_metadata": {
+								"public_id": "small_body_image_pregnancy_544cbe22c7",
+								"resource_type": "image"
+							}
+						},
+						"medium": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677943800/medium_body_image_pregnancy_544cbe22c7.jpg",
+							"hash": "medium_body_image_pregnancy_544cbe22c7",
+							"mime": "image/jpeg",
+							"name": "medium_body-image-pregnancy.jpg",
+							"path": null,
+							"size": 28.65,
+							"width": 750,
+							"height": 563,
+							"provider_metadata": {
+								"public_id": "medium_body_image_pregnancy_544cbe22c7",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677943800/thumbnail_body_image_pregnancy_544cbe22c7.jpg",
+							"hash": "thumbnail_body_image_pregnancy_544cbe22c7",
+							"mime": "image/jpeg",
+							"name": "thumbnail_body-image-pregnancy.jpg",
+							"path": null,
+							"size": 3.93,
+							"width": 208,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_body_image_pregnancy_544cbe22c7",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "body_image_pregnancy_544cbe22c7",
+					"ext": ".jpg",
+					"mime": "image/jpeg",
+					"size": 134.92,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677943800/body_image_pregnancy_544cbe22c7.jpg",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "body_image_pregnancy_544cbe22c7",
+						"resource_type": "image"
+					},
+					"createdAt": "2023-03-04T15:30:01.404Z",
+					"updatedAt": "2023-03-04T17:41:18.365Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 1,
+					"attributes": {
+						"name": "הריון",
+						"createdAt": "2023-03-04T15:49:17.564Z",
+						"updatedAt": "2023-03-04T15:57:42.832Z",
+						"publishedAt": "2023-03-04T15:57:42.827Z"
+					}
+				},
+				{
+					"id": 19,
+					"attributes": {
+						"name": "גוף ונפש",
+						"createdAt": "2023-03-05T05:37:57.568Z",
+						"updatedAt": "2023-03-05T05:38:29.665Z",
+						"publishedAt": "2023-03-05T05:38:29.660Z"
+					}
+				},
+				{
+					"id": 5,
+					"attributes": {
+						"name": "כושר",
+						"createdAt": "2023-03-04T15:54:24.193Z",
+						"updatedAt": "2023-03-04T15:57:59.764Z",
+						"publishedAt": "2023-03-04T15:57:59.759Z"
+					}
+				},
+				{
+					"id": 6,
+					"attributes": {
+						"name": "דימוי גוף",
+						"createdAt": "2023-03-04T17:48:24.679Z",
+						"updatedAt": "2023-03-04T17:48:28.399Z",
+						"publishedAt": "2023-03-04T17:48:28.393Z"
+					}
+				}
+			]
+		}
+	},
+	{
+		"id": 3,
+		"title": "מערכת היחסים הכי ארוכה שהיתה לי",
+		"excerpt": "בניגוד למערכות יחסים משמעותיות אחרות, אני לא זוכרת את התאריך המדוייק שהיא התחילה. רק שזה היה אי שם בשנת 2008",
+		"content": "<h2 style=\"text-align: right\">הקשר הכי ארוך שהיה לי הוא עם הפרעת האכילה שלי</h2><p style=\"text-align: right\">הייתם מצפים שאגיד עם דורון, נכון?<br>במרץ הרי נחגוג 11 שנים יחד. אבל האמת שלא..</p><p style=\"text-align: right\">בניגוד למערכות יחסים משמעותיות אחרות, אני לא זוכרת את התאריך המדוייק שהיא התחילה. רק שזה היה אי שם בשנת 2008.<br>אבל את היום שזה התחיל אני זוכרת כאילו זה היה אתמול. את ההתרגשות של ההתחלה, אני עדיין יכולה להרגיש כמעט במדויק.</p><p style=\"text-align: right\">וואלה, כשאני חושבת על זה, ב-2008 ה״רומן״ הזה רק התממש, קיבל צורה.<br>המערכת יחסית עם הפרעת האכילה התחילה תכלס כבר בכיתה ה׳.<br>חזרתי מבית הספר עם חברה והצהרנו שאנחנו בדיאטה ולא נאכל יותר מ-700 קלוריות באותו היום! גם את הרגע הזה אני זוכרת טוב מאוד.<br>זו היתה הפעם הראשונה שחוסר הביטחון הפנימי התחיל לקבל תוקף במעשים בעולם החיצוני.</p><p style=\"text-align: right\">אני לא יודעת להגיד למה ואיך כבר בכיתה ה׳ היתה לי את המודעות הזו לגוף ולנראות, או את הלקסיקון הזה של דיאטה וקלוריות.<br>אמא שלי לא היתה מהנשים שלא אהבו את הגוף שלהן, כך שזה לא חילחל אלי ממנה, ההפך!<br>מאז שאני זוכרת אותה היא אישה מלאת ביטחון, מרשימה, חזקה, עצמאית, ליידיבוסית חושילינג של שנות ה-90.<br>אז לא, זה לא הגיע מהבית.</p><p style=\"text-align: right\"><img src=\"https://worth-it.studio/img/blog/hadas-with-miri.jpg\" alt=\"Hadas with mom and Amos\"></p><h3 style=\"text-align: right\">לא משנה, זה הגיע.</h3><p style=\"text-align: right\">ומאותו רגע, זה התחיל לעצב אותי.<br>שנים של שנאה עצמית, חוסר ביטחון, צורך באישורים מהסביבה, ההרגשה שאני לא מספיק..</p><p style=\"text-align: right\">כל אלו יצרו אצלי מציאות של חוסר שליטה. הערכת החסר של ה\"עצמי\" הציבו סטנדרטים ממש <strong>ממש</strong> נמוכים, אם בכלל, לאנשים שאני מכניסה לחיים שלי, ללב שלי, לתחתונים שלי.<br>רק כי רציתי חברה, אישור, יחס.. וא.נשים ניצלו את זה.<br>הרי כמה זה קל לצבור ביטחון ע״י רמיסה של האחר? ואני הייתי מטרה כל כך קלה.</p><p style=\"text-align: right\">בסופו של דבר, כל הספין של חוסר השליטה הגיע גם לאוכל.<br>בולמוסים בלתי נשלטים, בהם יכלתי לפרק מקרר שלם רק בשביל לנסות לסתום את החור ענק שהיה לי בלב.</p><p style=\"text-align: right\">ואז.. בגיל 20, הצלחתי להקיא.<br>אומייגוד! הרגשת השליטה!! הנה היא!<br>נשבעת שבחיים לא הרגשתי כל כך חזקה, בשליטה, מלכת העולם - לא פחות.<br>הנה, אני סופסוף שולטת במשהו! במה שאני מכניסה ומוציאה מהגוף שלי.<br>זו באמת הרגשה ממכרת. השליטה הזו.</p><p style=\"text-align: right\">בהתחלה חשבתי שמדובר רק בעניין של נראות ולרדת במשקל.<br>אבל הירידה במשקל נעצרת באיזשהו שלב.<br>הגוף נכנס למצב של סטרס. לא משנה כמה תקיאי - הגוף ילמד לקחת את מה שהוא יכול, הכי מהר שאפשר ולאגור אותו לפני שתספיקי להוציא את זה החוצה.</p><h3 style=\"text-align: right\">לקח לי כמה שנים להבין שהרגשת השליטה היא זו שאני מחפשת</h3><p style=\"text-align: right\">הצורך, הבאמת קיומי, להיות אסרטיבית בחיים של עצמי. להוביל ולא להיות מובלת.</p><p style=\"text-align: right\">רק אז התחלתי את התהליך האמיתי של השינוי (עם עזרה של טיפול פסיכולוגי כמובן והמון כח רצון) מלהיות הסמרטוט רצפה שמנגבים איתו את המיץ של הזבל, לליידיבוסית חושילינג של המאה ה-21 (את זה דווקא כן לגמריי קיבלתי מאמא).</p><p style=\"text-align: right\">הפוסט הזה יוצא יותר ארוך ממה שתכננתי.. (כיאה לפוסט שמדבר על מערכת יחסים ארוכה) אז נראה לי שאכתוב אותו בחלקים.</p><p style=\"text-align: right\">אסיים לעכשיו ואגיד שהפרעות אכילה לא נעלמות.<br>הקול הזה בראש לא משתתק לגמריי. הוא תמיד מלווה אותי, אבל היום מקבל התייחסות שונה לחלוטין.<br>היום אני כבר לא מקיאה, אין ספק שהבולמיה לימדה אותי על הצורך שלי בשליטה, וזה מה שבחרתי לקחת ממנה.</p><p style=\"text-align: right\">איך זה בא לידי ביטוי בחיים שלי, בעסק שלי ואפילו בהריון שלי, אני כבר אספר בפוסט הבא. :)</p><h3 style=\"text-align: right\">ועוד דבר אחרון</h3><p style=\"text-align: right\">אם את או אתה קוראים את זה ומזדהים, נמצאים באיזשהו מקום חשוך ומרגישים חסרי שליטה, אתן.ם לא לבד!<br>אם תרצו לפנות אלי ולדבר איתי, אני יותר מאשמח! ואתן.ם יותר ממוזמנות.ים 💜</p>",
+		"date": "2023-02-16",
+		"author": null,
+		"slug": "my-longest-relationship",
+		"featured_image": {
+			"data": {
+				"id": 15,
+				"attributes": {
+					"name": "my-longest-relationship.jpeg",
+					"alternativeText": null,
+					"caption": null,
+					"width": 1900,
+					"height": 2533,
+					"formats": {
+						"large": {
+							"ext": ".jpeg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946872/large_my_longest_relationship_f208b39ecc.jpg",
+							"hash": "large_my_longest_relationship_f208b39ecc",
+							"mime": "image/jpeg",
+							"name": "large_my-longest-relationship.jpeg",
+							"path": null,
+							"size": 73.42,
+							"width": 750,
+							"height": 1000,
+							"provider_metadata": {
+								"public_id": "large_my_longest_relationship_f208b39ecc",
+								"resource_type": "image"
+							}
+						},
+						"small": {
+							"ext": ".jpeg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946871/small_my_longest_relationship_f208b39ecc.jpg",
+							"hash": "small_my_longest_relationship_f208b39ecc",
+							"mime": "image/jpeg",
+							"name": "small_my-longest-relationship.jpeg",
+							"path": null,
+							"size": 26.05,
+							"width": 375,
+							"height": 500,
+							"provider_metadata": {
+								"public_id": "small_my_longest_relationship_f208b39ecc",
+								"resource_type": "image"
+							}
+						},
+						"medium": {
+							"ext": ".jpeg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946871/medium_my_longest_relationship_f208b39ecc.jpg",
+							"hash": "medium_my_longest_relationship_f208b39ecc",
+							"mime": "image/jpeg",
+							"name": "medium_my-longest-relationship.jpeg",
+							"path": null,
+							"size": 47.59,
+							"width": 563,
+							"height": 750,
+							"provider_metadata": {
+								"public_id": "medium_my_longest_relationship_f208b39ecc",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".jpeg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946870/thumbnail_my_longest_relationship_f208b39ecc.jpg",
+							"hash": "thumbnail_my_longest_relationship_f208b39ecc",
+							"mime": "image/jpeg",
+							"name": "thumbnail_my-longest-relationship.jpeg",
+							"path": null,
+							"size": 5.08,
+							"width": 117,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_my_longest_relationship_f208b39ecc",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "my_longest_relationship_f208b39ecc",
+					"ext": ".jpeg",
+					"mime": "image/jpeg",
+					"size": 174.63,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946869/my_longest_relationship_f208b39ecc.jpg",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "my_longest_relationship_f208b39ecc",
+						"resource_type": "image"
+					},
+					"createdAt": "2023-03-04T16:21:12.460Z",
+					"updatedAt": "2023-03-04T16:21:12.460Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 6,
+					"attributes": {
+						"name": "דימוי גוף",
+						"createdAt": "2023-03-04T17:48:24.679Z",
+						"updatedAt": "2023-03-04T17:48:28.399Z",
+						"publishedAt": "2023-03-04T17:48:28.393Z"
+					}
+				},
+				{
+					"id": 19,
+					"attributes": {
+						"name": "גוף ונפש",
+						"createdAt": "2023-03-05T05:37:57.568Z",
+						"updatedAt": "2023-03-05T05:38:29.665Z",
+						"publishedAt": "2023-03-05T05:38:29.660Z"
+					}
+				},
+				{
+					"id": 3,
+					"attributes": {
+						"name": "הפרעות אכילה",
+						"createdAt": "2023-03-04T15:50:28.732Z",
+						"updatedAt": "2023-03-04T15:57:33.307Z",
+						"publishedAt": "2023-03-04T15:57:33.302Z"
+					}
+				},
+				{
+					"id": 2,
+					"attributes": {
+						"name": "מערכות יחסים",
+						"createdAt": "2023-03-04T15:50:12.799Z",
+						"updatedAt": "2023-03-04T15:58:22.869Z",
+						"publishedAt": "2023-03-04T15:57:51.193Z"
+					}
+				},
+				{
+					"id": 8,
+					"attributes": {
+						"name": "ביטחון עצמי",
+						"createdAt": "2023-03-04T17:58:03.559Z",
+						"updatedAt": "2023-03-04T17:58:06.089Z",
+						"publishedAt": "2023-03-04T17:58:06.084Z"
+					}
+				},
+				{
+					"id": 7,
+					"attributes": {
+						"name": "שליטה",
+						"createdAt": "2023-03-04T17:56:24.322Z",
+						"updatedAt": "2023-03-04T17:56:26.476Z",
+						"publishedAt": "2023-03-04T17:56:26.471Z"
+					}
+				}
+			]
+		}
+	},
+	{
+		"id": 4,
+		"title": "משחקי שליטה",
+		"excerpt": "החיים מחלקים לנו קלפים, ואין לנו שליטה עליהם. אלא רק על איך אנחנו משחקים איתם",
+		"content": "<h2 style=\"text-align: right\">זה אירוני, כי אין לנו באמת יותר מידי שליטה על שום דבר.</h2><p style=\"text-align: right\">הרגשת השליטה היא אשליה.<br>יש לנו שליטה אך רק על עצמנו ועל איך אנחנו מגיבים בתוך סיטואציות חסרות שליטה בחיים שלנו.<br>ובתכלס - זה המון!</p><p style=\"text-align: right\">זה פוסט המשך ל״<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://worth-it.studio/post/my-longest-relationship/\">מערכת יחסים הכי ארוכה שהיתה לי</a>״ אבל השם ארוך גם ככה ולהוסיף לו את המילה ״המשך״ היה נראה לי כבר מוגזם, אז תזרמו איתי :)</p><p style=\"text-align: right\">אני רוצה לשתף אתכם ב-3 שיעורים שלמדתי על שליטה, עצמית בעיקר, ששינו לי את החיים, בתקווה שתתחברו ותקחו משהו מזה גם אליכם.</p><p style=\"text-align: right\"></p><p style=\"text-align: right\"><img src=\"https://worth-it.studio/img/blog/cards.jpg\" alt=\"Cards\"></p><h3 style=\"text-align: right\">השיעור הראשון שלמדתי הוא שהחיים מחלקים לנו קלפים, ואין לנו שליטה עליהם. אלא רק על איך אנחנו משחקים איתם.</h3><p style=\"text-align: right\">את השיעור הזה למדתי כשהחלטתי לצאת ממעגל הבולמוסים וההקאות.<br>השליטה המדומיינת שיש בבולמיה לא מחזיקה לאורך זמן, הייתי צריכה להבין איך אני באמת יכולה לשלוט על החיים שלי בלי להזיק לעצמי כל כך.</p><p style=\"text-align: right\">אז לקחתי שליטה על התזונה שלי - התחלתי לאכול בריא. ממש להתייחס לגוף שלי כאל מקדש ולהזין אותו בדברים טובים, בריאים וטעימים.<br>התחלתי לקחת שליטה על הגוף שלי - לעשות ספורט, להרגיש חזקה, עצמאית ובלתי מנוצחת.</p><p style=\"text-align: right\">והפעם, בניגוד לשנים שהייתי אסירה בתוך מעגל של הפרעת האכילה, הבנתי זה חייב להיות מאוזן, כיף ובר התמדה! בקיצור.. אורח חיים בריא.</p><p style=\"text-align: right\">בסופו של דבר, בצורה כזו או אחרת, לקחתי את ההפרעה הזו שלי, היכרתי בה, חיבקתי אותה ועשיתי לה אדפטציה. אותה אדפטציה, היא גם זו שבזכותה הקמתי את העסק שלי.<br>כמו שכתבתי בפוסט הקודם, הפרעות אכילה לא נעלמות.</p><p style=\"text-align: right\">אז במקום להיות כלואה בתוך הלופ ההרסני של הבולמיה, שברתי את הנרטיב והפכתי אותה למשהו בונה!</p><h3 style=\"text-align: right\">השיעור השני הוא שאני לא אחנך או אשנה אף אחד, אני יכולה לשלוט רק בצורה בה אני מגיבה בתוך סיטואציות מול אחרים.</h3><p style=\"text-align: right\">השיעור הזה ליטרלי שיפר פלאים ואפילו הציל את מערכת היחסים שלי עם אמא שלי.<br>אני בת יחידה לאם חד הורית. אמא שלי היא האישה הכי וואו שאני מכירה!<br>אבל דינמיקה עם כל כך הרבה אסטרוגן במעגל סגור מביאה איתה את הקשיים שלה.<br>אני אפילו לא נכנסת לפער בסטייט אוף מיינד בנינו שמגיע עם העובדה שאמא שלי ילדה אותי בגיל 42 (!!)</p><p style=\"text-align: right\">אחד מהדברים שהכי קשה להבין ויותר קשה ליישם הוא שאנחנו לא נשנה את ההורים שלנו. לעולם.<br>לא משנה כמה נגיד את זה לעצמנו וננסה לשנן את זה כמו מנטרה, כל עוד לא נרגיש את זה, באמת נרגיש את זה, זה לא יעבוד.</p><p style=\"text-align: right\">זה לא שפתאום אני מסכימה עם הדפוסים או עם ההתנהלות שלה במקרים מסויימים, אבל עכשיו אני יודעת שיש לי את היכולת בחירה את השליטה על איך אני מגיבה לכל אלו, וזה מביא כל כך הרבה שלוות נפש ואורך רוח.</p><p style=\"text-align: right\">את השיעור השלישי למדתי רק ביולי האחרון.<br>מכירים את התקופות האלו שמרגיש שהכל קורס? שהאדמה נשמטת לנו מתחת לרגליים? שהדברים הכי יציבים בחיים מתערערים? אז כזה.</p><p style=\"text-align: right\"><img src=\"https://worth-it.studio/img/blog/you-got-this.jpg\" alt=\"you got this\"></p><h3 style=\"text-align: right\">באותה נקודת זמן היתה לי הארה, שהחיים קורים, זורקים עלינו מלא שיט ואין לנו שליטה על זה. בחיים לא תהיה.</h3><p style=\"text-align: right\">אנחנו חייבים חייבים חייבים להיות בטוב עם עצמנו, להאמין בדרך שלנו, להיות בזן שלנו כי זו הדרך היחידה שנוכל להתמודד עם הכאוס שקורה שם בחוץ.</p><p style=\"text-align: right\">אין שום סיכוי שנוכל לשלוט בעולם המשוגע הזה, ולהתמודד מול שיגעון בשיגעון כנראה לא יוביל למשהו שפוי. כל עוד נהיה שלמים עם עצמנו, בשקט פנימי. נדע ונרגיש שאנחנו חזקים ויציבים מספיק - נשרוד כל סערה.</p><p style=\"text-align: right\">קל להגיד - קשה ליישם, אבל לגמריי שווה לנסות!</p><p style=\"text-align: right\">וואו ועוד לא התחלתי בכלל לדבר על השליטה, או יותר נכון על החוסר שליטה בהריון.<br>בגדול אני עדיין לומדת איך להתמודד מול זה, אבל אני בטוחה שהשילוב של שלושת השיעורים ששיתפתי אתכם הם כלים נהדרים להתחיל איתם!</p><p style=\"text-align: right\">!Stay tuned</p>",
+		"date": "2023-03-01",
+		"author": null,
+		"slug": "control-games",
+		"featured_image": {
+			"data": {
+				"id": 14,
+				"attributes": {
+					"name": "puppet.jpg",
+					"alternativeText": null,
+					"caption": null,
+					"width": 1920,
+					"height": 1280,
+					"formats": {
+						"large": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946872/large_puppet_2ed03eda94.jpg",
+							"hash": "large_puppet_2ed03eda94",
+							"mime": "image/jpeg",
+							"name": "large_puppet.jpg",
+							"path": null,
+							"size": 54.1,
+							"width": 1000,
+							"height": 667,
+							"provider_metadata": {
+								"public_id": "large_puppet_2ed03eda94",
+								"resource_type": "image"
+							}
+						},
+						"small": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946871/small_puppet_2ed03eda94.jpg",
+							"hash": "small_puppet_2ed03eda94",
+							"mime": "image/jpeg",
+							"name": "small_puppet.jpg",
+							"path": null,
+							"size": 16.97,
+							"width": 500,
+							"height": 333,
+							"provider_metadata": {
+								"public_id": "small_puppet_2ed03eda94",
+								"resource_type": "image"
+							}
+						},
+						"medium": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946872/medium_puppet_2ed03eda94.jpg",
+							"hash": "medium_puppet_2ed03eda94",
+							"mime": "image/jpeg",
+							"name": "medium_puppet.jpg",
+							"path": null,
+							"size": 31.62,
+							"width": 750,
+							"height": 500,
+							"provider_metadata": {
+								"public_id": "medium_puppet_2ed03eda94",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946871/thumbnail_puppet_2ed03eda94.jpg",
+							"hash": "thumbnail_puppet_2ed03eda94",
+							"mime": "image/jpeg",
+							"name": "thumbnail_puppet.jpg",
+							"path": null,
+							"size": 5.93,
+							"width": 234,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_puppet_2ed03eda94",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "puppet_2ed03eda94",
+					"ext": ".jpg",
+					"mime": "image/jpeg",
+					"size": 278.27,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946871/puppet_2ed03eda94.jpg",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "puppet_2ed03eda94",
+						"resource_type": "image"
+					},
+					"createdAt": "2023-03-04T16:21:12.360Z",
+					"updatedAt": "2023-03-04T16:21:12.360Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 8,
+					"attributes": {
+						"name": "ביטחון עצמי",
+						"createdAt": "2023-03-04T17:58:03.559Z",
+						"updatedAt": "2023-03-04T17:58:06.089Z",
+						"publishedAt": "2023-03-04T17:58:06.084Z"
+					}
+				},
+				{
+					"id": 19,
+					"attributes": {
+						"name": "גוף ונפש",
+						"createdAt": "2023-03-05T05:37:57.568Z",
+						"updatedAt": "2023-03-05T05:38:29.665Z",
+						"publishedAt": "2023-03-05T05:38:29.660Z"
+					}
+				},
+				{
+					"id": 7,
+					"attributes": {
+						"name": "שליטה",
+						"createdAt": "2023-03-04T17:56:24.322Z",
+						"updatedAt": "2023-03-04T17:56:26.476Z",
+						"publishedAt": "2023-03-04T17:56:26.471Z"
+					}
+				},
+				{
+					"id": 4,
+					"attributes": {
+						"name": "לייף סטייל",
+						"createdAt": "2023-03-04T15:51:01.571Z",
+						"updatedAt": "2023-03-04T15:58:07.976Z",
+						"publishedAt": "2023-03-04T15:58:07.970Z"
+					}
+				},
+				{
+					"id": 5,
+					"attributes": {
+						"name": "כושר",
+						"createdAt": "2023-03-04T15:54:24.193Z",
+						"updatedAt": "2023-03-04T15:57:59.764Z",
+						"publishedAt": "2023-03-04T15:57:59.759Z"
+					}
+				},
+				{
+					"id": 9,
+					"attributes": {
+						"name": "Life Hacks",
+						"createdAt": "2023-03-04T18:14:30.521Z",
+						"updatedAt": "2023-03-04T18:14:33.234Z",
+						"publishedAt": "2023-03-04T18:14:33.229Z"
+					}
+				}
+			]
+		}
+	},
+	{
+		"id": 5,
+		"title": "לחיות על הקצה",
+		"excerpt": "תמיד הייתי בחורה קיצונית. אבל לשני הקיצונים האלו, לא הייתי מוכנה.",
+		"content": "<h2 style=\"text-align: right\">כבר תקופה שאני חיה על שני קצוות. <br>מצד אחד, יוצרת חיים. מצד שני, מתמודדת עם ההזדקנות של אמא שלי</h2><p style=\"text-align: right\">מרפי, כמו מרפי, הוא בן זו&amp;%#.</p><p style=\"text-align: right\">ממש בהפרש של כמה חודשים מהזמן שנכנסתי להריון, המצב הבריאותי של אמא שלי התחיל להתדרדר.</p><p style=\"text-align: right\">כך שיצא, שמתחילת ההריון אני מסתובבת בעיקר באיכילוב, מוסדות שיקום ומהיום, כשארצה לראות את אמא, זה יהיה בבית אבות.</p><p style=\"text-align: right\">חשבתי שיש לי את כל הזמן שבעולם, אז לקחתי את זה באיזי עד שהחלטתי שאני רוצה להיות אמא. היה לי חשוב להיכנס להריון כשאני באמת רוצה ומוכנה לשלב הזה בחיים.</p><p style=\"text-align: right\">הייתי רגועה גם בזכות הגנים הטובים של אמא שלי :) היא ילדה אותי כשהיא הייתה בת 42, אז לא הייתי בלחץ.</p><p style=\"text-align: right\">והנה אני, בת 34, מוכנה ומזומנה!</p><p style=\"text-align: right\"><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1677946766/IMG_20230124132154_e547b4e07a.jpg\" alt=\"IMG20230124132154.jpg\" width=\"2693\" height=\"1532\"></p><p style=\"text-align: right\">אבל וואלה, כל הפעמים שהתלהבתי מאותם גנים טובים שהיא מורישה לי, לא חשבתי אפילו לרגע על החלק הפחות זוהר של העניין, על זה שאצטרך להתמודד עם הזיקנה שלה כשאני עוד צעירה יחסית.</p><p style=\"text-align: right\">לראות את האישה הכי מרשימה וחזקה שאני מכירה הופכת לשברירית.</p><p style=\"text-align: right\">להתמודד עם תחושת הכעס שיש לי כלפיה ועל ההתנהלות שלה, שהביאה אותה למצב הזה, למרות שכל מה שאני רוצה להרגיש זו חמלה.</p><p style=\"text-align: right\">להסתובב בכל הארץ לחפש עבורה את בית האבות שיהיה לא פחות ממושלם - כי מגיע לה אפילו יותר מזה.</p><p style=\"text-align: right\">להיות בקשר יומיומי עם חברות סיעוד, ביטוח לאומי, רופאים, עורכי דין, וכל שאר הגופים שמי בכלל חשב עליהם לפני?</p><p style=\"text-align: right\"><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1677946552/IMG_20230126152815_c6faecd432.jpg\" alt=\"IMG20230126152815.jpg\" width=\"4624\" height=\"2608\"></p><h3>להסתכל לזיקנה ישר בעיניים. מבט נוקב ולא להישבר.<br>ולצד כל זה, ליצור בתוכי חיים חדשים.&nbsp;</h3><p style=\"text-align: right\">תמיד הייתי בחורה קיצונית. אבל לשני הקיצונים האלו, לא הייתי מוכנה.</p><p style=\"text-align: right\">אני בת יחידה לאם חד הורית, מאז שאני זוכרת את עצמי היינו רק שתינו מול העולם.</p><p style=\"text-align: right\">אין לנו קשרים משפחתיים קרובים. אמא שלי תמיד היתה זאב בודד, וככה היא גם בחרה לגדל אותי. בלי הלהקה.</p><p style=\"text-align: right\">ועכשיו, אני מתמודדת עם כל מה שקורה לבד. (עם עזרה ותמיכה מדהימה של דורון ומחברים קרובים - אבל עדיין.. לבד.)</p><p style=\"text-align: right\">פעם, כשהייתי ילדה, חסרת ביטחון ומלאת רחמים עצמיים, כל פעם כשקרה לי משהו מבאס ישר חשבתי ״ברור שזה יקרה דווקא לי״. זה היה הסטייט אוף מיינד שלי.</p><p style=\"text-align: right\">היום, אני כבר לא שם. למרות שזה מקום מאוד נח ליפול אליו.</p><p style=\"text-align: right\">התקופה האחרונה (והמאתגרת בלשון המעטה) חידדה אצלי שני עקרונות שאני מאוד מאמינה בהם, עקרונות שעוזרים לי למצוא את הבאלאנס כשאני מרגישה על הקצה.</p><p style=\"text-align: right\">אותם אני מתכננת להעביר לילדים שלי, מנסה להעביר לכל האהובים שלי, ומקווה שיעברו גם למי שקורא את זה עכשיו.</p><h3 style=\"text-align: right\">קודם כל, לזכור היקום מביא לנו דברים שאנחנו מסוגלים להתמודד איתם.</h3><p style=\"text-align: right\">גם אם המצב נראה הכי נורא בעולם - והוא אכן לא פשוט. זה שלנו - ואנחנו לגמריי יכולים לנצח את זה.</p><p style=\"text-align: right\">לא לשקוע למקום של תבוסתנות, אלא לקחת את זה למקום של עוצמה ואמונה בעצמנו.&nbsp;</p><p style=\"text-align: right\">ולא לשכוח שיש לנו את מה שצריך כדי לעבור גם את החרא הזה.</p><p style=\"text-align: right\">&nbsp;&nbsp;<img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1677946949/20210801_013730_06349ed421.jpg\" alt=\"20210801_013730.jpg\" width=\"4032\" height=\"2268\"></p><h3 style=\"text-align: right\">וחשוב לא פחות, משפחה מבחירה.</h3><p style=\"text-align: right\">כל מי שמכיר אותי, מכיר את המונח הזה טוב מאוד!</p><p style=\"text-align: right\">אומנם אין לי משפחה קרובה מקרבת דם. אבל כן יש לי משפחה מדהימה, אוהבת, תומכת, לא שופטת אבל כן משקפת כשצריך.</p><p style=\"text-align: right\">משפחה שלגמרי בחרתי! הלהקה שמעולם לא היתה לי.</p><p style=\"text-align: right\">סביבה בטוחה שאיתה אני מרגישה בנח לתקשר את הקשיים שלי, את הרגשות שלי, העיקר לא לבלוע הכל פנימה ולהיות עם זה לבד.</p><p style=\"text-align: right\">אז הנה אני. חיה לי על שני קצוות, מנסה לשמור על שפיות. לפעמים מצליחה ולפעמים קצת פחות.<br>נלחמת כשצריך, נשענת כשצריך, כותבת - מסתבר שזה עוזר, והולכת להשתין כל 10 דק׳ (עדיין הריון וזה..)</p>",
+		"date": "2023-03-05",
+		"author": null,
+		"slug": "living-on-the-edge",
+		"featured_image": {
+			"data": {
+				"id": 11,
+				"attributes": {
+					"name": "IMG-20210909-WA0023.jpg",
+					"alternativeText": null,
+					"caption": null,
+					"width": 1280,
+					"height": 960,
+					"formats": {
+						"large": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946548/large_IMG_20210909_WA_0023_37b6de5607.jpg",
+							"hash": "large_IMG_20210909_WA_0023_37b6de5607",
+							"mime": "image/jpeg",
+							"name": "large_IMG-20210909-WA0023.jpg",
+							"path": null,
+							"size": 150.69,
+							"width": 1000,
+							"height": 750,
+							"provider_metadata": {
+								"public_id": "large_IMG_20210909_WA_0023_37b6de5607",
+								"resource_type": "image"
+							}
+						},
+						"small": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946547/small_IMG_20210909_WA_0023_37b6de5607.jpg",
+							"hash": "small_IMG_20210909_WA_0023_37b6de5607",
+							"mime": "image/jpeg",
+							"name": "small_IMG-20210909-WA0023.jpg",
+							"path": null,
+							"size": 40.12,
+							"width": 500,
+							"height": 375,
+							"provider_metadata": {
+								"public_id": "small_IMG_20210909_WA_0023_37b6de5607",
+								"resource_type": "image"
+							}
+						},
+						"medium": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946547/medium_IMG_20210909_WA_0023_37b6de5607.jpg",
+							"hash": "medium_IMG_20210909_WA_0023_37b6de5607",
+							"mime": "image/jpeg",
+							"name": "medium_IMG-20210909-WA0023.jpg",
+							"path": null,
+							"size": 89.06,
+							"width": 750,
+							"height": 563,
+							"provider_metadata": {
+								"public_id": "medium_IMG_20210909_WA_0023_37b6de5607",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946547/thumbnail_IMG_20210909_WA_0023_37b6de5607.jpg",
+							"hash": "thumbnail_IMG_20210909_WA_0023_37b6de5607",
+							"mime": "image/jpeg",
+							"name": "thumbnail_IMG-20210909-WA0023.jpg",
+							"path": null,
+							"size": 7.51,
+							"width": 208,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_IMG_20210909_WA_0023_37b6de5607",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "IMG_20210909_WA_0023_37b6de5607",
+					"ext": ".jpg",
+					"mime": "image/jpeg",
+					"size": 197.09,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677946547/IMG_20210909_WA_0023_37b6de5607.jpg",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "IMG_20210909_WA_0023_37b6de5607",
+						"resource_type": "image"
+					},
+					"createdAt": "2023-03-04T16:15:48.531Z",
+					"updatedAt": "2023-03-04T16:15:48.531Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 2,
+					"attributes": {
+						"name": "מערכות יחסים",
+						"createdAt": "2023-03-04T15:50:12.799Z",
+						"updatedAt": "2023-03-04T15:58:22.869Z",
+						"publishedAt": "2023-03-04T15:57:51.193Z"
+					}
+				},
+				{
+					"id": 9,
+					"attributes": {
+						"name": "Life Hacks",
+						"createdAt": "2023-03-04T18:14:30.521Z",
+						"updatedAt": "2023-03-04T18:14:33.234Z",
+						"publishedAt": "2023-03-04T18:14:33.229Z"
+					}
+				},
+				{
+					"id": 1,
+					"attributes": {
+						"name": "הריון",
+						"createdAt": "2023-03-04T15:49:17.564Z",
+						"updatedAt": "2023-03-04T15:57:42.832Z",
+						"publishedAt": "2023-03-04T15:57:42.827Z"
+					}
+				},
+				{
+					"id": 14,
+					"attributes": {
+						"name": "הזדקנות",
+						"createdAt": "2023-03-04T18:31:19.167Z",
+						"updatedAt": "2023-03-04T18:31:20.747Z",
+						"publishedAt": "2023-03-04T18:31:20.743Z"
+					}
+				},
+				{
+					"id": 11,
+					"attributes": {
+						"name": "הורים",
+						"createdAt": "2023-03-04T18:29:56.993Z",
+						"updatedAt": "2023-03-04T18:29:59.620Z",
+						"publishedAt": "2023-03-04T18:29:59.615Z"
+					}
+				},
+				{
+					"id": 13,
+					"attributes": {
+						"name": "אמא",
+						"createdAt": "2023-03-04T18:31:03.142Z",
+						"updatedAt": "2023-03-04T18:31:04.938Z",
+						"publishedAt": "2023-03-04T18:31:04.933Z"
+					}
+				},
+				{
+					"id": 10,
+					"attributes": {
+						"name": "משפחה",
+						"createdAt": "2023-03-04T18:29:31.858Z",
+						"updatedAt": "2023-03-04T18:29:34.185Z",
+						"publishedAt": "2023-03-04T18:29:34.181Z"
+					}
+				},
+				{
+					"id": 12,
+					"attributes": {
+						"name": "מסוגלות עצמית",
+						"createdAt": "2023-03-04T18:30:07.889Z",
+						"updatedAt": "2023-03-04T18:30:40.538Z",
+						"publishedAt": "2023-03-04T18:30:09.581Z"
+					}
+				}
+			]
+		}
+	},
+	{
+		"id": 6,
+		"title": "והן חיו באושר וכושר עד עצם היום הזה",
+		"excerpt": "היום אנחנו מחבקות אחת את השניה ולחושות ״בסוף הכל יסתדר, הדס תמיד צודקת״.",
+		"content": "<h2><span style=\"color: rgb(0, 0, 0)\">גם אם נשים בצד את העובדה שאני מזל תאומים, חיות בתוכי 2 הדסיות (לפחות).</span></h2><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">כל אחת כבודה במקומה מונח. בעבר, אחת היתה רדומה, היום היא הדומיננטית.</span><br><span style=\"color: rgb(0, 0, 0)\">היא מחבקת את הדס של פעם ולוחשת לה ״בסוף הכל יסתדר, הדס תמיד צודקת״</span></p><p style=\"text-align: right\"><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1678622130/hadas_beer_1dc9138c5c.jpg\" alt=\"hadas-beer.jpeg\" width=\"765\" height=\"675\"></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">נפלאות החיים; כמה שהם מורכבים ככה הם מלמדים. מלאים באירועי עבר שבנו אותנו למי שאנחנו היום.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">כשהתחלתי לכתוב את הבלוג הצהרתי שאני מרגישה בנוח לדבר על דברים שלאחרים קצת יותר קשה להציף על פני השטח, להיות ספר פתוח. </span><br><span style=\"color: rgb(0, 0, 0)\">אני מרגישה שאני עומדת מאחורי ההצהרה שלי, ויחד עם זאת, חשוב לא להתעלם מהצד השני של המטבע, מחצי הכוס המלאה.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">חוויות מאתגרות ואירועים מורכבים, הולידו הדס מאושרת וחזקה שעומדת מאחורי החיים שהיא עברה ומסתכלת עליהם בגאווה שאין לה סוף.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">לא הייתי משנה בהם כלום. טוב אולי רק דבר אחד.. אבל את זה אשמור לפעם אחרת.</span></p><p style=\"text-align: right\"></p><h3><span style=\"color: rgb(0, 0, 0)\">ואיפה הכושר נכנס לסיפור? מבחינתי הוא בלתי נפרד מהאושר.&nbsp;</span></h3><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">הכושר לימד אותי עצמאות מה היא, בנה אצלי ביטחון, הרגשת מסוגלות, משמעת ושינוי תודעה - כן כן, ממש כמו סמים (״טריינספוטינג 2״ אמרו את זה קודם).</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">אחד מהדברים היותר יפים שאני עדה להם בסטודיו, הוא מתאמנות ומתאמנים שמגיעים לאימון אחרי יום קשה, מבאס, שובר ויוצאים מפה מאושרים ומחוייכים, שינוי של 180 מעלות. זה באמת מחזה מדהים!</span><br></p><h3><span style=\"color: rgb(0, 0, 0)\">שינוי. הוא יכול לבוא ברגע והוא יכול להיבנות במשך שנים.</span></h3><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">מילדה שהלכה את הדרך ליסודי ולבית הספר במבט מושפל למדרכה - הפכתי לאישה שהולכת זקוף עם ראש מורם.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">ממישהי שבעבר שתקה ופחדה להביע, או אפילו להכיר בזה שיש לה דעה, שמא לא יאהבו או יסכימו איתה - עכשיו שמישהו ינסה להשתיק אותי.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">פעם נתתי שיתייחסו אלי כאל סמרטוט רצפה - היום אני רוצה לראות את האמיץ שרק ינסה לעשות לי, או לאהובים שלי עוול.</span><br></p><p style=\"text-align: right\"><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1677995057/IMG_20200727_151858_890_f738cd4828.jpg\" alt=\"IMG_20200727_151858_890.jpg\" width=\"1080\" height=\"1080\"></p><p>אל תטעו, הדס של פעם עדיין איפשהו כאן בפנים.</p><p>מידי פעם היא מתעוררת ומציפה מחדש חוסר ביטחון, סרטים, פחדים וחששות.הקול שלה אומנם חלש מבעבר, אבל ההד שלו לא פראייר.</p><p>אז בין לסט לסט אני מחבקת אותה.</p><p>כל פעם שאני שוברת עוד שיא אני מרימה לה.</p><p>כל אימון שאני עושה, למרות שממש אין לי כח אליו, אני יודעת שגם למענה אני עושה אותו.</p><p></p><p>וזה מה שצריך לזכור כשרוצים להיכנס לכושר.&nbsp;</p><p>לא את המשקל, לא את ההיקף, לא את הנראות (תאמינו לי שכל אלו יגיעו!) אלא את עצמנו, של היום, של פעם וחשוב לא פחות, את של העתיד.</p><p></p>",
+		"date": "2023-03-12",
+		"author": null,
+		"slug": "happily-ever-fitness",
+		"featured_image": {
+			"data": {
+				"id": 10,
+				"attributes": {
+					"name": "IMG_20200727_151858_890.jpg",
+					"alternativeText": null,
+					"caption": null,
+					"width": 4592,
+					"height": 3064,
+					"formats": {
+						"large": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677958816/large_IMG_20200727_151858_890_01e733238a.jpg",
+							"hash": "large_IMG_20200727_151858_890_01e733238a",
+							"mime": "image/jpeg",
+							"name": "large_IMG_20200727_151858_890.jpg",
+							"path": null,
+							"size": 89.67,
+							"width": 1000,
+							"height": 667,
+							"provider_metadata": {
+								"public_id": "large_IMG_20200727_151858_890_01e733238a",
+								"resource_type": "image"
+							}
+						},
+						"small": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677958816/small_IMG_20200727_151858_890_01e733238a.jpg",
+							"hash": "small_IMG_20200727_151858_890_01e733238a",
+							"mime": "image/jpeg",
+							"name": "small_IMG_20200727_151858_890.jpg",
+							"path": null,
+							"size": 26.41,
+							"width": 500,
+							"height": 334,
+							"provider_metadata": {
+								"public_id": "small_IMG_20200727_151858_890_01e733238a",
+								"resource_type": "image"
+							}
+						},
+						"medium": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677958816/medium_IMG_20200727_151858_890_01e733238a.jpg",
+							"hash": "medium_IMG_20200727_151858_890_01e733238a",
+							"mime": "image/jpeg",
+							"name": "medium_IMG_20200727_151858_890.jpg",
+							"path": null,
+							"size": 53.07,
+							"width": 750,
+							"height": 500,
+							"provider_metadata": {
+								"public_id": "medium_IMG_20200727_151858_890_01e733238a",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677958815/thumbnail_IMG_20200727_151858_890_01e733238a.jpg",
+							"hash": "thumbnail_IMG_20200727_151858_890_01e733238a",
+							"mime": "image/jpeg",
+							"name": "thumbnail_IMG_20200727_151858_890.jpg",
+							"path": null,
+							"size": 7.95,
+							"width": 234,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_IMG_20200727_151858_890_01e733238a",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "IMG_20200727_151858_890_01e733238a",
+					"ext": ".jpg",
+					"mime": "image/jpeg",
+					"size": 1386.55,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1677958816/IMG_20200727_151858_890_01e733238a.jpg",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "IMG_20200727_151858_890_01e733238a",
+						"resource_type": "image"
+					},
+					"createdAt": "2023-03-04T16:15:48.087Z",
+					"updatedAt": "2023-03-04T19:40:17.010Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 5,
+					"attributes": {
+						"name": "כושר",
+						"createdAt": "2023-03-04T15:54:24.193Z",
+						"updatedAt": "2023-03-04T15:57:59.764Z",
+						"publishedAt": "2023-03-04T15:57:59.759Z"
+					}
+				},
+				{
+					"id": 8,
+					"attributes": {
+						"name": "ביטחון עצמי",
+						"createdAt": "2023-03-04T17:58:03.559Z",
+						"updatedAt": "2023-03-04T17:58:06.089Z",
+						"publishedAt": "2023-03-04T17:58:06.084Z"
+					}
+				},
+				{
+					"id": 4,
+					"attributes": {
+						"name": "לייף סטייל",
+						"createdAt": "2023-03-04T15:51:01.571Z",
+						"updatedAt": "2023-03-04T15:58:07.976Z",
+						"publishedAt": "2023-03-04T15:58:07.970Z"
+					}
+				},
+				{
+					"id": 12,
+					"attributes": {
+						"name": "מסוגלות עצמית",
+						"createdAt": "2023-03-04T18:30:07.889Z",
+						"updatedAt": "2023-03-04T18:30:40.538Z",
+						"publishedAt": "2023-03-04T18:30:09.581Z"
+					}
+				},
+				{
+					"id": 16,
+					"attributes": {
+						"name": "שינויים",
+						"createdAt": "2023-03-04T19:00:48.860Z",
+						"updatedAt": "2023-03-04T19:01:22.927Z",
+						"publishedAt": "2023-03-04T19:00:50.903Z"
+					}
+				},
+				{
+					"id": 15,
+					"attributes": {
+						"name": "לפני אחרי",
+						"createdAt": "2023-03-04T19:00:25.274Z",
+						"updatedAt": "2023-03-04T19:01:35.954Z",
+						"publishedAt": "2023-03-04T19:00:28.629Z"
+					}
+				},
+				{
+					"id": 19,
+					"attributes": {
+						"name": "גוף ונפש",
+						"createdAt": "2023-03-05T05:37:57.568Z",
+						"updatedAt": "2023-03-05T05:38:29.665Z",
+						"publishedAt": "2023-03-05T05:38:29.660Z"
+					}
+				}
+			]
+		}
+	},
+	{
+		"id": 7,
+		"title": "נועה ו״התאוריה האורבכית״",
+		"excerpt": "21 שנים בלעדיה. אני כמעט כפול מהגיל הנצחי שלה, ולעד אסתכל עליה מלמטה בהערצה.",
+		"content": "<h2>אני חלק ממשפחה שכולה.</h2><p>היום, בדיוק לפני 21 שנה, ב-17.3.2002, נועה, בת דודה שלי, נרצחה בפיגוע ירי.<br>היא היתה רק בת 18, ואני רק בת 14</p><p><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1678995592/S1_KED_Xr_YL_0_0_235_320_large_6a3b9608ca.jpg\" alt=\"S1KEDXrYL_0_0_235_320_large.jpg\" width=\"235\" height=\"320\"></p><h3>כשאני חושבת על זה עברו יותר שנים בלעדיה מאשר איתה.<br>וואו. איזה מיינדפאק.</h3><p>נועה היתה, ועדיין, אחת הדמויות המשמעותיות בחיים שלי, לעד תהיה המודל לחיקוי שלי.<br>לא הספקתי להיפרד ממנה. אבל לפחות הספקתי להגיד לה זה עוד כשהייתה בחיים.</p><p>היא היתה הדבר הכי מופלא בעולם. מבפנים ומבחוץ. כל כך חכמה ונבונה, מפזרת אהבת חינם בשפע, מלאה בחמלה, נדיבה, אכפתית, חברותית, לא שיפוטית (אני יכולה להמשיך שעות..).</p><p>היא היתה הראשונה והיחידה שהאמנתי לה כשהיא אמרה לי שאני לא שמנה.</p><p>אני ממש זוכרת את הרגע ההוא ואת ההרגשה שהיא נתנה לי, הייתי בת 12 בערך וזו היתה הפעם הראשונה שלא הרגשתי שנאה עצמית כשהסתכלתי במראה.&nbsp;</p><p>אני לנצח אהיה אסירת תודה לה על רגע החסד הזה.</p><h3>תמיד שאבתי ממנה השראה, בכל מובן אפשרי.&nbsp;</h3><p>אחרי שהיא נרצחה הבטחתי לה ולעצמי שאמשיך את הדרך שלה במה שרק אוכל, ואולי כך אצליח לגרום לה להמשיך לחיות, בצורה כזו או אחרת.. דרכי.</p><p>אני מקווה שאני מצליחה לקיים את ההבטחה הזו.</p><p>היא אהבה לכתוב (מי יודע.. אולי היצר שיש לי לכתיבה הגיע ממנה).</p><p>כשהייתה בת 18, ממש זמן קצר לפני הרצח, היא כתבה טקסט מטורף, טקסט שלא נתפס שילדה בת 18 כתבה אותו.</p><p>כל שנה אנחנו קוראים אותו באזכרה שלה.</p><h3>היום הבלוג מוקדש לנועה 🖤</h3><p>ממליצה ומזמינה אתכן.ם לקרוא את <a target=\"_blank\" rel=\"\" href=\"http://www.noaorbach.info/category/%D7%94%D7%9E%D7%9B%D7%AA%D7%91-%D7%A9%D7%9B%D7%AA%D7%91%D7%94-%D7%A0%D7%95%D7%A2%D7%94\">הטקסט שכתבה</a>. במובן מסויים, אפשר להגיד שהוא הצוואה שהיא השאירה מאחור, לכולנו.</p><p></p>",
+		"date": "2023-03-17",
+		"author": null,
+		"slug": "noa-orbach",
+		"featured_image": {
+			"data": {
+				"id": 28,
+				"attributes": {
+					"name": "E97CD49C-4A15-835D-F86C-5DD26CB28B45.webp",
+					"alternativeText": null,
+					"caption": null,
+					"width": 600,
+					"height": 439,
+					"formats": {
+						"small": {
+							"ext": ".webp",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1678995592/small_E97_CD_49_C_4_A15_835_D_F86_C_5_DD_26_CB_28_B45_7a26c3bd54.webp",
+							"hash": "small_E97_CD_49_C_4_A15_835_D_F86_C_5_DD_26_CB_28_B45_7a26c3bd54",
+							"mime": "image/webp",
+							"name": "small_E97CD49C-4A15-835D-F86C-5DD26CB28B45.webp",
+							"path": null,
+							"size": 20.87,
+							"width": 500,
+							"height": 366,
+							"provider_metadata": {
+								"public_id": "small_E97_CD_49_C_4_A15_835_D_F86_C_5_DD_26_CB_28_B45_7a26c3bd54",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".webp",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1678995592/thumbnail_E97_CD_49_C_4_A15_835_D_F86_C_5_DD_26_CB_28_B45_7a26c3bd54.webp",
+							"hash": "thumbnail_E97_CD_49_C_4_A15_835_D_F86_C_5_DD_26_CB_28_B45_7a26c3bd54",
+							"mime": "image/webp",
+							"name": "thumbnail_E97CD49C-4A15-835D-F86C-5DD26CB28B45.webp",
+							"path": null,
+							"size": 6.67,
+							"width": 213,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_E97_CD_49_C_4_A15_835_D_F86_C_5_DD_26_CB_28_B45_7a26c3bd54",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "E97_CD_49_C_4_A15_835_D_F86_C_5_DD_26_CB_28_B45_7a26c3bd54",
+					"ext": ".webp",
+					"mime": "image/webp",
+					"size": 29.91,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1678995592/E97_CD_49_C_4_A15_835_D_F86_C_5_DD_26_CB_28_B45_7a26c3bd54.webp",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "E97_CD_49_C_4_A15_835_D_F86_C_5_DD_26_CB_28_B45_7a26c3bd54",
+						"resource_type": "image"
+					},
+					"createdAt": "2023-03-16T19:39:52.832Z",
+					"updatedAt": "2023-03-16T19:39:52.832Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 9,
+					"attributes": {
+						"name": "Life Hacks",
+						"createdAt": "2023-03-04T18:14:30.521Z",
+						"updatedAt": "2023-03-04T18:14:33.234Z",
+						"publishedAt": "2023-03-04T18:14:33.229Z"
+					}
+				},
+				{
+					"id": 18,
+					"attributes": {
+						"name": "כתיבה",
+						"createdAt": "2023-03-04T19:15:07.163Z",
+						"updatedAt": "2023-03-04T19:15:38.435Z",
+						"publishedAt": "2023-03-04T19:15:09.482Z"
+					}
+				},
+				{
+					"id": 17,
+					"attributes": {
+						"name": "נועה אורבך",
+						"createdAt": "2023-03-04T19:14:29.713Z",
+						"updatedAt": "2023-03-04T19:14:31.476Z",
+						"publishedAt": "2023-03-04T19:14:31.472Z"
+					}
+				}
+			]
+		}
+	},
+	{
+		"id": 9,
+		"title": "ברוך שעשני אישה",
+		"excerpt": "גולדסטאר טעו או צדקו בקמפיין ״תגיד תודה שאתה גבר״? אולי זה בכלל מקרה הילד חסר הביטחון שמפצה על כך בבריונות לאחרים? בכל אופן, קחו גולדסטאר ותקראו.",
+		"content": "<h2><span style=\"color: rgb(0, 0, 0)\">סה״כ אני אוהבת להיות אישה.</span></h2><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">אני אוהבת את האחווה, לחגוג את המיניות. אני אוהבת את הרגישות, המורכבות, את יכולת ההכלה. </span><br><span style=\"color: rgb(0, 0, 0)\">אני אוהבת את הנשיות העדינה ואת הנשיות הכוחנית ואני אוהבת במיוחד לשחק בין שתי הקצוות האלו.</span></p><p style=\"text-align: right\"><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1679115277/IMG_20201231_131239_447_8c1ae6faef.jpg\" alt=\"IMG_20201231_131239_447.jpg\" width=\"752\" height=\"1347\"></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">לפעמים אני ממש מרחמת על גברים. </span><br><span style=\"color: rgb(0, 0, 0)\">על זה שאותם חינכו לא להראות רגשות, לבלוע הכל פנימה, לא לבכות.. אתם רציניים?! בכי זו אורגזמה רגשית!</span></p><h3><span style=\"color: rgb(0, 0, 0)\">ואני מגדלת בתוכי בן.&nbsp;</span></h3><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">אני לא אשקר, מאוד קיוויתי לבן, מכל מיני סיבות.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">הראשונה היא, מערכת היחסים המורכבת שלי עם אמא שלי. </span><br>במיוחד עכשיו כש<span style=\"color: rgb(0, 0, 0)\">אני נמצאת במקום לא פשוט איתה. </span><br><span style=\"color: rgb(0, 0, 0)\">לצד רגשות של הערצה והערכה שאין לה סוף, יש גם את הדאגה למצבה וחרדה שבחיים לא הרגשתי. </span><br><span style=\"color: rgb(0, 0, 0)\">על כל זה תוסיפו גם כעס אדיר ושום יכולת לשחרר ממנו, לא משנה כמה אני מנסה. </span><br><span style=\"color: rgb(0, 0, 0)\">וואו ואני מנסה.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">המחשבה על לגדל בת ועל הסיכוי שמערכת היחסים שלי ושלה תהיה דומה, באיזושהי צורה, למערכת היחסים שלי עם אמא שלי דיי מבהילה אותי.&nbsp;</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">הסיבה השניה, היא שעד כמה שיכול להיות מדהים להיות אישה, באמת שצריך לעבור שבעה מדורי גיהנום כדי ללמוד להנות מזה.&nbsp;</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">מי שעוקב.ת אחרי הבלוג, אולי מצליח.ה להבין חלק מהדברים שעברתי עד שהגעתי לנקודה שאני נמצאת בה היום, ועד כמה המסע הזה לא היה ועדיין לא קל. </span><br><span style=\"color: rgb(0, 0, 0)\">(כמו שזה לא קל לכתוב פוליטיקלי קורקט לשני המינים רק כי השפה העברית היא כזו פטריארכלית).</span></p><h3><span style=\"color: rgb(0, 0, 0)\">אניוואי.. זה פאקינג מפחיד להיות בת!</span></h3><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">העובדה שאחת מכל אחת מוטרדת מינית, ההליכה לבד בלילה ברחוב, האפליה במקומות העבודה, האלימות, סם אונס, ההערות, המבטים, חוסר הייצוג במעגל מקבלי ההחלטות, השכר הנמוך, וכל אלו הם רק חלקיק מהמציאות שאנחנו חיים (או יותר נכון חיות) כבר עשורים, אם לא מאות שנים.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">ועכשיו, המצב במדינה. </span><br><span style=\"color: rgb(0, 0, 0)\">ואני ממש לא מדברת כאן על פוליטיקה! אלא על אקטואליה.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">זכויות של מיעוטים נשללות, הדמוקרטיה קורסת ולא רחוק היום שכל אחת וכל אחד מאיתנו יטעם את הדייסה שמבשלים לנו. </span><br><span style=\"color: rgb(0, 0, 0)\">גם ימין וגם שמאל, גם נשים וגם גברים, גם סטרייטים וגם להט״בים. </span><br><span style=\"color: rgb(0, 0, 0)\">אז איך למען השם מגדלים בעולם הזה בת??&nbsp;</span></p><h3><span style=\"color: rgb(0, 0, 0)\">אני מגיעה משושלת של נשים חזקות.</span></h3><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">(״שושולת״.. הכוונה לאמא הג׳אדאית שלי ולאישה שאני גדלתי להיות.)</span><br><span style=\"color: rgb(0, 0, 0)\">היתה לי ולדורון שיחה לא הרבה זמן לפני שנכנסתי להריון, כבר אז אמרתי בפה מלא שאני רוצה בן, אבל באותה שיחה גם היתה לי הארה: שאם תהיה לנו בת אני לגמריי אבין למה. </span><br><span style=\"color: rgb(0, 0, 0)\">כדי שאוכל להמשיך את רצף הנשים החזקות שהעולם הזה כה צריך.</span></p><h3><span style=\"color: rgb(0, 0, 0)\">אבל בואנה זו אחריות ממש כבדה!</span></h3><p><span style=\"color: rgb(0, 0, 0)\">האם אצליח לעשות את זה? </span><br><span style=\"color: rgb(0, 0, 0)\">אמא שלי, הלא היא הנינג׳ה הראשית, כבר לא במצב להעביר את חכמת האישה החזקה הלאה. </span><br><span style=\"color: rgb(0, 0, 0)\">האם לי יש את מה שצריך כדי לעשות את זה בעצמי?&nbsp;</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">אז אני שמחה שיש לי בבטן בן. ואני מקווה שבהריון הבא תהיה לנו בת :)&nbsp;</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">ככה אני אדע שלאורך החיים ילווה אותה אח מדהים, שאני ודורון נגדל על פי הערכים שלנו. </span><br><span style=\"color: rgb(0, 0, 0)\">אח שיגן עליה, במקומות ובזמנים שאנחנו לא נוכל.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">ואם באמת תהיה לנו מתישהו בת, אני אעשה הכל כדי לחנך אותה ולהעניק לה את ההעצמה הנשית שכל ילדה וכל אישה צריכה שתהיה לה, כדי ליהנות מהזכות שיש לנו - להיות נשים. </span><br><span style=\"color: rgb(0, 0, 0)\">חזקות, מורכבות, רגישות, מיניות ואדירות!</span></p><p style=\"text-align: right\"><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1679117200/IMG_20220814_225902_691_b8af7dd545.jpg\" alt=\"IMG_20220814_225902_691.jpg\" width=\"1050\" height=\"1547\"></p>",
+		"date": "2023-03-21",
+		"author": null,
+		"slug": "man-i-feel-like-a-woman",
+		"featured_image": {
+			"data": {
+				"id": 31,
+				"attributes": {
+					"name": "IMG_1302.jpeg",
+					"alternativeText": null,
+					"caption": null,
+					"width": 1536,
+					"height": 2048,
+					"formats": {
+						"large": {
+							"ext": ".jpeg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1679125400/large_IMG_1302_2ca57da443.jpg",
+							"hash": "large_IMG_1302_2ca57da443",
+							"mime": "image/jpeg",
+							"name": "large_IMG_1302.jpeg",
+							"path": null,
+							"size": 164.38,
+							"width": 750,
+							"height": 1000,
+							"provider_metadata": {
+								"public_id": "large_IMG_1302_2ca57da443",
+								"resource_type": "image"
+							}
+						},
+						"small": {
+							"ext": ".jpeg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1679125400/small_IMG_1302_2ca57da443.jpg",
+							"hash": "small_IMG_1302_2ca57da443",
+							"mime": "image/jpeg",
+							"name": "small_IMG_1302.jpeg",
+							"path": null,
+							"size": 45.57,
+							"width": 375,
+							"height": 500,
+							"provider_metadata": {
+								"public_id": "small_IMG_1302_2ca57da443",
+								"resource_type": "image"
+							}
+						},
+						"medium": {
+							"ext": ".jpeg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1679125400/medium_IMG_1302_2ca57da443.jpg",
+							"hash": "medium_IMG_1302_2ca57da443",
+							"mime": "image/jpeg",
+							"name": "medium_IMG_1302.jpeg",
+							"path": null,
+							"size": 97.68,
+							"width": 563,
+							"height": 750,
+							"provider_metadata": {
+								"public_id": "medium_IMG_1302_2ca57da443",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".jpeg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1679125398/thumbnail_IMG_1302_2ca57da443.jpg",
+							"hash": "thumbnail_IMG_1302_2ca57da443",
+							"mime": "image/jpeg",
+							"name": "thumbnail_IMG_1302.jpeg",
+							"path": null,
+							"size": 5.71,
+							"width": 117,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_IMG_1302_2ca57da443",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "IMG_1302_2ca57da443",
+					"ext": ".jpeg",
+					"mime": "image/jpeg",
+					"size": 568.56,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1679125397/IMG_1302_2ca57da443.jpg",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "IMG_1302_2ca57da443",
+						"resource_type": "image"
+					},
+					"createdAt": "2023-03-18T07:43:21.347Z",
+					"updatedAt": "2023-03-18T07:43:21.347Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 13,
+					"attributes": {
+						"name": "אמא",
+						"createdAt": "2023-03-04T18:31:03.142Z",
+						"updatedAt": "2023-03-04T18:31:04.938Z",
+						"publishedAt": "2023-03-04T18:31:04.933Z"
+					}
+				},
+				{
+					"id": 8,
+					"attributes": {
+						"name": "ביטחון עצמי",
+						"createdAt": "2023-03-04T17:58:03.559Z",
+						"updatedAt": "2023-03-04T17:58:06.089Z",
+						"publishedAt": "2023-03-04T17:58:06.084Z"
+					}
+				},
+				{
+					"id": 1,
+					"attributes": {
+						"name": "הריון",
+						"createdAt": "2023-03-04T15:49:17.564Z",
+						"updatedAt": "2023-03-04T15:57:42.832Z",
+						"publishedAt": "2023-03-04T15:57:42.827Z"
+					}
+				},
+				{
+					"id": 11,
+					"attributes": {
+						"name": "הורים",
+						"createdAt": "2023-03-04T18:29:56.993Z",
+						"updatedAt": "2023-03-04T18:29:59.620Z",
+						"publishedAt": "2023-03-04T18:29:59.615Z"
+					}
+				},
+				{
+					"id": 24,
+					"attributes": {
+						"name": "אפליה",
+						"createdAt": "2023-03-18T05:18:04.723Z",
+						"updatedAt": "2023-03-18T05:18:07.374Z",
+						"publishedAt": "2023-03-18T05:18:07.369Z"
+					}
+				},
+				{
+					"id": 26,
+					"attributes": {
+						"name": "אקטואליה",
+						"createdAt": "2023-03-18T05:19:10.224Z",
+						"updatedAt": "2023-03-18T05:19:12.871Z",
+						"publishedAt": "2023-03-18T05:19:12.866Z"
+					}
+				},
+				{
+					"id": 25,
+					"attributes": {
+						"name": "ישראל 2023",
+						"createdAt": "2023-03-18T05:18:40.304Z",
+						"updatedAt": "2023-03-18T05:18:42.384Z",
+						"publishedAt": "2023-03-18T05:18:42.380Z"
+					}
+				},
+				{
+					"id": 23,
+					"attributes": {
+						"name": "לידה",
+						"createdAt": "2023-03-18T05:17:42.573Z",
+						"updatedAt": "2023-03-18T05:17:45.117Z",
+						"publishedAt": "2023-03-18T05:17:45.112Z"
+					}
+				},
+				{
+					"id": 21,
+					"attributes": {
+						"name": "מגדר",
+						"createdAt": "2023-03-18T05:16:01.642Z",
+						"updatedAt": "2023-03-18T05:16:09.959Z",
+						"publishedAt": "2023-03-18T05:16:04.215Z"
+					}
+				},
+				{
+					"id": 22,
+					"attributes": {
+						"name": "נשיות",
+						"createdAt": "2023-03-18T05:17:09.822Z",
+						"updatedAt": "2023-03-18T05:17:12.668Z",
+						"publishedAt": "2023-03-18T05:17:12.662Z"
+					}
+				},
+				{
+					"id": 12,
+					"attributes": {
+						"name": "מסוגלות עצמית",
+						"createdAt": "2023-03-04T18:30:07.889Z",
+						"updatedAt": "2023-03-04T18:30:40.538Z",
+						"publishedAt": "2023-03-04T18:30:09.581Z"
+					}
+				},
+				{
+					"id": 10,
+					"attributes": {
+						"name": "משפחה",
+						"createdAt": "2023-03-04T18:29:31.858Z",
+						"updatedAt": "2023-03-04T18:29:34.185Z",
+						"publishedAt": "2023-03-04T18:29:34.181Z"
+					}
+				},
+				{
+					"id": 27,
+					"attributes": {
+						"name": "הורות",
+						"createdAt": "2023-03-18T06:16:55.173Z",
+						"updatedAt": "2023-03-18T06:16:58.279Z",
+						"publishedAt": "2023-03-18T06:16:58.274Z"
+					}
+				}
+			]
+		}
+	},
+	{
+		"id": 8,
+		"title": "When I'm 65",
+		"excerpt": "כן אני יודעת שבשיר זה 64. אבל הביטלס שרים על גיל, אני מדברת על משקל.",
+		"content": "<h2><span style=\"color: rgb(0, 0, 0)\">אז למה דווקא 65? כי היום אני שוקלת 65 ק״ג. כל ההריון חשבתי על הרגע שבו אגיע למשקל הזה.</span></h2><p>זה היה משקל השיא שלי, כשחזרתי מהודו. <br>נקודת הזמן שבה הרגשתי הכי רע עם עצמי ועם הגוף שלי. שם גם היתה נקודת המפנה. <br>החלטתי לא לחזור לבולמיה אלא לנסות גישה אחרת, בריאה יותר. לקח לי הרבה שנים למצוא את הדרך שלי לאורח חיים בריא שאני נהנית ממנו, אבל שם בערך זה התחיל.</p><p><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1678299179/IMG_1696_copy_e21b2e0378.jpg\" alt=\"IMG_1696 copy.JPG\" width=\"480\" height=\"640\">הודו 2009</p><h3>עכשיו <span style=\"color: rgb(0, 0, 0)\">כל מיני שאלות וחששות עולות</span></h3><p><span style=\"color: rgb(0, 0, 0)\">אני ״רק״ בשבוע 25, כלומר שיש לי עוד כמה קילוגרמים לעלות.</span><br><span style=\"color: rgb(0, 0, 0)\">האם עליתי יותר מידי? מהר מידי? האם התזונה שלי בריאה מספיק? האם אני משחררת מידי? כמה מתוך העליה הזו אלו נוזלים? כמה שומן? וכמה זה בכלל הבייבי?</span><br><span style=\"color: rgb(0, 0, 0)\">האם אני אצליח לחזור לעצמי??</span></p><p><span style=\"color: rgb(0, 0, 0)\">דיברתי על זה בפוסטים קודמים, על הקול הזה בראש, של ההפרעת אכילה, הוא לא נעלם. הוא עדיין איתי.</span><br><span style=\"color: rgb(0, 0, 0)\">אבל היום אני יותר מנהלת אותו מאשר שהוא אותי.</span></p><p><span style=\"color: rgb(0, 0, 0)\">(ואולי זה בכלל לא נכון לייחס את התחושות האלו רק להפרעות אכילה? אני מניחה שאלו מחשבות וחששות לגיטימיות שכל אישה מרגישה בשלב כזה או אחר בהריון. </span><br><span style=\"color: rgb(0, 0, 0)\">בכל אופן, אצלי, הקול הזה מתקשר באופן ישיר לאותם שדים ישנים).</span></p><h3><span style=\"color: rgb(0, 0, 0)\">מצד אחד, מפחיד אותי לעבור את המספר הזה.</span></h3><p><span style=\"color: rgb(0, 0, 0)\">אני לא רוצה, ויותר מזה - אני לא מוכנה לחזור למקום שהייתי בו פעם.</span><br><span style=\"color: rgb(0, 0, 0)\">בזמנו הבטחתי לעצמי שאני לא אגיע למשקל הזה יותר לעולם!</span></p><p><br><span style=\"color: rgb(0, 0, 0)\">עבדתי כל כך קשה, במשך יותר מעשור כדי להגיע למקום של אהבה וקבלה עצמית, להתחזק, להתחטב ולעוף על עצמי ועל הגוף שלי. </span><br><span style=\"color: rgb(0, 0, 0)\">רב החיים זה הרגיש לי כמו משימה בלתי אפשרית.</span></p><h3><span style=\"color: rgb(0, 0, 0)\">ומצד שני, פתאום הקול הזה, מפעם, כמעט ולא נשמע.</span></h3><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">הבעיטות שאני מרגישה בתוך הבטן חזקות יותר מהקול בתוך הראש.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">הפעם זה מרגיש אחרת. </span><br><span style=\"color: rgb(0, 0, 0)\">זו לא רק אני עכשיו, אני חולקת את הגוף שלי עם הילד שלי, אני מייצרת חיים.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">אז אולי המספר הוא רק טריגר? אולי לא הוא מה שבאמת מפחיד אותי?</span><br><span style=\"color: rgb(0, 0, 0)\">כי מסתבר שעד כמה שעובי (שם בטן) קטן וחסר ישע, הוא מנצח בנוק אאוט את המפלצת שמתחת למיטה.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">נראה לי שאני יותר מפחדת ממה שיקרה כשעובי יהפוך לתינוק. </span><br><span style=\"color: rgb(0, 0, 0)\">ואני אשאר לבד עם הגוף שלי, כשהוא יחזור להיות רק שלי. ולא שלנו..</span></p><h3><span style=\"color: rgb(0, 0, 0)\">כשלא יהיו יותר בעיטות, הקול ישוב ויתחזק?</span></h3><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">האם תהיה לי פחות תחושת אחריות כשזו שוב תהיה רק אני?</span><br><span style=\"color: rgb(0, 0, 0)\">או שאולי אחרי הלידה יהיו לי אפילו יותר כלים לנהל את הקול הזה טוב יותר?</span><br><span style=\"color: rgb(0, 0, 0)\">ואולי זה יהיה קול אחר בכלל?</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">אני שואלת כי אני באמת לא יודעת.. </span><br><span style=\"color: rgb(0, 0, 0)\">ואני מאמינה שאלו שאלות שחשוב לשאול, חשוב להציף, חשוב להיות מודעת.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">עד כמה שהדברים שאני כותבת אולי נשמעים רחוקים לחלק מהבנות שקוראות את זה, אני בטוחה שהם נשמעים ממש מוכרים לאחרות. </span><br><span style=\"color: rgb(0, 0, 0)\">וזו מטרת הבלוג :) לגרום לנו להבין שאנחנו לא לבד.</span></p><p style=\"text-align: right\"><span style=\"color: rgb(0, 0, 0)\">אז עד שאחצה את הגשר, אמשיך לשאוב כוחות מהבעיטות של עובי, אמשיך ליהנות מג׳חנון של שבת בלי נקיפות מצפון ואמשיך לדעת, בבטחון מלא, שהכל יהיה ממש בסדר.</span></p><p style=\"text-align: right\"><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1678557733/20191211_163259_f9acf4074b.jpg\" alt=\"20191211_163259.jpg\" width=\"1488\" height=\"2640\">הודו 2019. והכל ממש בסדר</p><p style=\"text-align: right\"></p>",
+		"date": "2023-04-06",
+		"author": null,
+		"slug": "when-im-65",
+		"featured_image": {
+			"data": {
+				"id": 21,
+				"attributes": {
+					"name": "i-yunmai-5jctAMjz21A-unsplash.jpg",
+					"alternativeText": null,
+					"caption": null,
+					"width": 1920,
+					"height": 1280,
+					"formats": {
+						"large": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1678267875/large_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de.jpg",
+							"hash": "large_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de",
+							"mime": "image/jpeg",
+							"name": "large_i-yunmai-5jctAMjz21A-unsplash.jpg",
+							"path": null,
+							"size": 63.69,
+							"width": 1000,
+							"height": 667,
+							"provider_metadata": {
+								"public_id": "large_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de",
+								"resource_type": "image"
+							}
+						},
+						"small": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1678267875/small_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de.jpg",
+							"hash": "small_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de",
+							"mime": "image/jpeg",
+							"name": "small_i-yunmai-5jctAMjz21A-unsplash.jpg",
+							"path": null,
+							"size": 16.76,
+							"width": 500,
+							"height": 333,
+							"provider_metadata": {
+								"public_id": "small_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de",
+								"resource_type": "image"
+							}
+						},
+						"medium": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1678267875/medium_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de.jpg",
+							"hash": "medium_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de",
+							"mime": "image/jpeg",
+							"name": "medium_i-yunmai-5jctAMjz21A-unsplash.jpg",
+							"path": null,
+							"size": 36.23,
+							"width": 750,
+							"height": 500,
+							"provider_metadata": {
+								"public_id": "medium_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1678267874/thumbnail_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de.jpg",
+							"hash": "thumbnail_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de",
+							"mime": "image/jpeg",
+							"name": "thumbnail_i-yunmai-5jctAMjz21A-unsplash.jpg",
+							"path": null,
+							"size": 4.67,
+							"width": 234,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de",
+					"ext": ".jpg",
+					"mime": "image/jpeg",
+					"size": 224.13,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1678267874/i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de.jpg",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "i_yunmai_5jct_A_Mjz21_A_unsplash_e4fadff5de",
+						"resource_type": "image"
+					},
+					"createdAt": "2023-03-08T09:31:15.624Z",
+					"updatedAt": "2023-03-08T09:31:15.624Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 19,
+					"attributes": {
+						"name": "גוף ונפש",
+						"createdAt": "2023-03-05T05:37:57.568Z",
+						"updatedAt": "2023-03-05T05:38:29.665Z",
+						"publishedAt": "2023-03-05T05:38:29.660Z"
+					}
+				},
+				{
+					"id": 6,
+					"attributes": {
+						"name": "דימוי גוף",
+						"createdAt": "2023-03-04T17:48:24.679Z",
+						"updatedAt": "2023-03-04T17:48:28.399Z",
+						"publishedAt": "2023-03-04T17:48:28.393Z"
+					}
+				},
+				{
+					"id": 1,
+					"attributes": {
+						"name": "הריון",
+						"createdAt": "2023-03-04T15:49:17.564Z",
+						"updatedAt": "2023-03-04T15:57:42.832Z",
+						"publishedAt": "2023-03-04T15:57:42.827Z"
+					}
+				},
+				{
+					"id": 3,
+					"attributes": {
+						"name": "הפרעות אכילה",
+						"createdAt": "2023-03-04T15:50:28.732Z",
+						"updatedAt": "2023-03-04T15:57:33.307Z",
+						"publishedAt": "2023-03-04T15:57:33.302Z"
+					}
+				},
+				{
+					"id": 20,
+					"attributes": {
+						"name": "משקל",
+						"createdAt": "2023-03-08T05:53:51.944Z",
+						"updatedAt": "2023-03-08T05:53:57.170Z",
+						"publishedAt": "2023-03-08T05:53:57.163Z"
+					}
+				}
+			]
+		}
+	},
+	{
+		"id": 10,
+		"title": "תובנות במקום צ׳ייסרים",
+		"excerpt": "רוק 30. עשור של שקט פנימי יחד עם שינויים מטלטלים. כמו חיבה לסודה, והריון.",
+		"content": "<h2>הו וואו. יומולדת 35! <br>השנה האחרונה שאותה אחגוג כפשוט \"הדס\".. (האומנם?)</h2><p>כשאני חושבת על זה.. זו תהיה השנה האחרונה שמה בעצם? <br>אני כבר יותר מ-7 חודשים לא \"רק הדס\".<br>יותר מ-7 חודשים שאני מגדלת את הילד שלנו בבטן, דואגת לו, מקריבה עבורו, מתחשבת בו, משתנה ומתפתחת יחד איתו.</p><p>אז האם המילה שאני מחפשת היא \"רק״?</p><h3>תכלס, חיים שלמים שאני לא \"רק\".</h3><p>תמיד הייתי הבת של אמא שלי, בשנה האחרונה אני גם שומרת הסף שלה וגם קצת אמא שלה. <br>למעלה מ-11 שנים אני חולקת את החיים שלי ואת הלב שלי עם הגבר שאיתו זכיתי לבלות עוד נצח (אמן!) <br>ואני תמיד משתדלת להיות אוזן וכתף לכל האהובות והאהובים שלי.<br></p><p>וגם בלי קשר לאנשים חיצוניים, משמעותיים ככל שיהיו, אני עולם ומלואו.<br>עולם שלם של רגשות, מסעות, משקעים ולמידה</p><p><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1686399519/beni_goren_zot_bb3eb3e500.jpg\" alt=\"beni-goren-zot.jpg\" width=\"865\" height=\"582\"><br>אז לא, \"רק\" זו ממש לא המילה שאני מחפשת.<br>נראה לי שיש לי את זה!</p><h3>זו לא השנה <strong>האחרונה</strong> שאני חוגגת כ... אלא <strong>הראשונה.</strong></h3><p>זו השנה הראשונה שאני חוגגת צלולה יותר.<br>אין מה לעשות, חודשים שהמערכת נקייה מאלכוהול וחומרים אחרים עושים את שלהם ;)<br>ואני שמה לב שאני שלמה יותר, רגועה יותר, בטוחה יותר.</p><p>פתאום השיתוף ברשת לא כזה דחוף לי. <br>מי בירך ומי לא, כבר הרבה פחות מעניין אותי.</p><p>אני יודעת להתייחס ולהתסכל על 365 הימים בהם אני מוקפת בא.נשים שהופכים את החיים שלי למדהימים ואוהבים ולא מתחשבנת על יום ספציפי בו קיבלתי/לא קיבלתי הודעה ובאיזו פלטפורמה.</p><p>אל תטעו, אני עדיין חוגגת את היומולדת שלי במשך חודש ימים, כי כמו שחכמים אמרו את זה קודם: \"אני תמיד נשאר אני\".<br>ואני - לעולם לא אפספס סיבה למסיבה</p><p><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1686398368/lehaim_cheers_63c104fa5f.jpg\" alt=\"lehaim-cheers.jpeg\" width=\"1200\" height=\"1600\"></p><h3>אז השנה אני ממש בסדר עם תובנות במקום צ'ייסרים.</h3><p><br>אבל שנה הבאה אני לגמריי בונה על שאיבות וקוקטיילים. ודגים נאים.<br>ואיקרה.</p>",
+		"date": "2023-05-23",
+		"author": "הדס משלי ויספלנר",
+		"slug": "insights-and-mocktails",
+		"featured_image": {
+			"data": {
+				"id": 34,
+				"attributes": {
+					"name": "the-thinking-woman.jpg",
+					"alternativeText": null,
+					"caption": null,
+					"width": 1200,
+					"height": 994,
+					"formats": {
+						"large": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1686398602/large_the_thinking_woman_f3ed16a946.jpg",
+							"hash": "large_the_thinking_woman_f3ed16a946",
+							"mime": "image/jpeg",
+							"name": "large_the-thinking-woman.jpg",
+							"path": null,
+							"size": 289.25,
+							"width": 1000,
+							"height": 828,
+							"provider_metadata": {
+								"public_id": "large_the_thinking_woman_f3ed16a946",
+								"resource_type": "image"
+							}
+						},
+						"small": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1686398602/small_the_thinking_woman_f3ed16a946.jpg",
+							"hash": "small_the_thinking_woman_f3ed16a946",
+							"mime": "image/jpeg",
+							"name": "small_the-thinking-woman.jpg",
+							"path": null,
+							"size": 76.03,
+							"width": 500,
+							"height": 414,
+							"provider_metadata": {
+								"public_id": "small_the_thinking_woman_f3ed16a946",
+								"resource_type": "image"
+							}
+						},
+						"medium": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1686398602/medium_the_thinking_woman_f3ed16a946.jpg",
+							"hash": "medium_the_thinking_woman_f3ed16a946",
+							"mime": "image/jpeg",
+							"name": "medium_the-thinking-woman.jpg",
+							"path": null,
+							"size": 172.59,
+							"width": 750,
+							"height": 621,
+							"provider_metadata": {
+								"public_id": "medium_the_thinking_woman_f3ed16a946",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1686398601/thumbnail_the_thinking_woman_f3ed16a946.jpg",
+							"hash": "thumbnail_the_thinking_woman_f3ed16a946",
+							"mime": "image/jpeg",
+							"name": "thumbnail_the-thinking-woman.jpg",
+							"path": null,
+							"size": 10.85,
+							"width": 189,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_the_thinking_woman_f3ed16a946",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "the_thinking_woman_f3ed16a946",
+					"ext": ".jpg",
+					"mime": "image/jpeg",
+					"size": 295.36,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1686398601/the_thinking_woman_f3ed16a946.jpg",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "the_thinking_woman_f3ed16a946",
+						"resource_type": "image"
+					},
+					"createdAt": "2023-06-10T12:03:24.919Z",
+					"updatedAt": "2023-06-10T12:03:24.919Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 27,
+					"attributes": {
+						"name": "הורות",
+						"createdAt": "2023-03-18T06:16:55.173Z",
+						"updatedAt": "2023-03-18T06:16:58.279Z",
+						"publishedAt": "2023-03-18T06:16:58.274Z"
+					}
+				},
+				{
+					"id": 1,
+					"attributes": {
+						"name": "הריון",
+						"createdAt": "2023-03-04T15:49:17.564Z",
+						"updatedAt": "2023-03-04T15:57:42.832Z",
+						"publishedAt": "2023-03-04T15:57:42.827Z"
+					}
+				},
+				{
+					"id": 18,
+					"attributes": {
+						"name": "כתיבה",
+						"createdAt": "2023-03-04T19:15:07.163Z",
+						"updatedAt": "2023-03-04T19:15:38.435Z",
+						"publishedAt": "2023-03-04T19:15:09.482Z"
+					}
+				},
+				{
+					"id": 29,
+					"attributes": {
+						"name": "תובנות",
+						"createdAt": "2023-06-05T04:20:48.596Z",
+						"updatedAt": "2023-06-05T04:20:51.656Z",
+						"publishedAt": "2023-06-05T04:20:51.652Z"
+					}
+				},
+				{
+					"id": 28,
+					"attributes": {
+						"name": "יום הולדת",
+						"createdAt": "2023-06-05T04:20:16.174Z",
+						"updatedAt": "2023-06-05T04:20:26.864Z",
+						"publishedAt": "2023-06-05T04:20:26.769Z"
+					}
+				}
+			]
+		}
+	},
+	{
+		"id": 11,
+		"title": "Ready or not.. here I come (back)",
+		"excerpt": "הפוסט הזה קצת מעלה בי את התחושות כמו של הפוסט הראשון. אין דרך אחרת להגיד את זה, התגעגעתי.",
+		"content": "<h2>קצת נעלמתי. טוב נו, אולי קצת הרבה..</h2><p>המון דברים קרו בינתיים ואני סה״כ בן אדם שאוהב לשתף. <br>אבל הפעם ההתכנסות פנימה היתה לי מאוד נעימה והתמסרתי אליה לגמריי. </p><p><img src=\"https://res.cloudinary.com/dslxto7hl/image/upload/v1705347757/hadas_worth_it_with_noam_cc2ee333c6.jpg\" alt=\"hadas-worth-it-with-noam.jpg\" width=\"1900\" height=\"1594\"><br>באותה נשימה, אני רואה נשים עצמאיות שגם עשו את המעבר אל האמהות וכן מצליחות להישאר ברשתות החבריות, להישאר רלוונטיות.<br>מצד אחד אני כל כך מתפעלת מהן, אילו תותחיות! ומצד שני, יש בי את החלק שמבקר את עצמי.</p><h2>״למה את לא מצליחה?!״</h2><p>כן, אני יודעת שאין טעם להשוואת האלו ושלכל אחת יש את הסיפור שלה ואת המאחורי הקלעים שלה.. אבל מי מאיתנו לא נופלת בזה?</p><p>אז הנה, במקום השוואה, אני משנה את זה להשראה, ואחרי תקופה שלגמריי נעלמתי מהרדר, אני מרגישה מוכנה לחזור ולהניע את עצמי מחדש. <br>כתיבת הפוסט הזה מבחינתי זה הצעד הראשון! <br><br>אומנם זה לא פוסט מקצועי או פרסומי, אין כאן מפרט לאימון מושלם שעושה טוב לגוף ולנפש או סרטונים עם מוזיקה מרימה שלקח לי נצח לערוך. <br>אבל זה צעד! צעד שמראה על כוונה, צעד שמוציא החוצה לעולם את מה שאני כבר הרבה זמן מתבחבשת בו בתוך תוכי. וגם זה משהו :)</p>",
+		"date": "2024-01-15",
+		"author": "הדס משלי ויספלנר",
+		"slug": "coming-back",
+		"featured_image": {
+			"data": {
+				"id": 37,
+				"attributes": {
+					"name": "pexels-polina-zimmerman-3747246.jpg",
+					"alternativeText": null,
+					"caption": null,
+					"width": 1920,
+					"height": 1280,
+					"formats": {
+						"large": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1705348818/large_pexels_polina_zimmerman_3747246_a509f43b4d.jpg",
+							"hash": "large_pexels_polina_zimmerman_3747246_a509f43b4d",
+							"mime": "image/jpeg",
+							"name": "large_pexels-polina-zimmerman-3747246.jpg",
+							"path": null,
+							"size": 44.94,
+							"width": 1000,
+							"height": 667,
+							"provider_metadata": {
+								"public_id": "large_pexels_polina_zimmerman_3747246_a509f43b4d",
+								"resource_type": "image"
+							}
+						},
+						"small": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1705348818/small_pexels_polina_zimmerman_3747246_a509f43b4d.jpg",
+							"hash": "small_pexels_polina_zimmerman_3747246_a509f43b4d",
+							"mime": "image/jpeg",
+							"name": "small_pexels-polina-zimmerman-3747246.jpg",
+							"path": null,
+							"size": 16.7,
+							"width": 500,
+							"height": 333,
+							"provider_metadata": {
+								"public_id": "small_pexels_polina_zimmerman_3747246_a509f43b4d",
+								"resource_type": "image"
+							}
+						},
+						"medium": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1705348818/medium_pexels_polina_zimmerman_3747246_a509f43b4d.jpg",
+							"hash": "medium_pexels_polina_zimmerman_3747246_a509f43b4d",
+							"mime": "image/jpeg",
+							"name": "medium_pexels-polina-zimmerman-3747246.jpg",
+							"path": null,
+							"size": 29.78,
+							"width": 750,
+							"height": 500,
+							"provider_metadata": {
+								"public_id": "medium_pexels_polina_zimmerman_3747246_a509f43b4d",
+								"resource_type": "image"
+							}
+						},
+						"thumbnail": {
+							"ext": ".jpg",
+							"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1705348817/thumbnail_pexels_polina_zimmerman_3747246_a509f43b4d.jpg",
+							"hash": "thumbnail_pexels_polina_zimmerman_3747246_a509f43b4d",
+							"mime": "image/jpeg",
+							"name": "thumbnail_pexels-polina-zimmerman-3747246.jpg",
+							"path": null,
+							"size": 5.82,
+							"width": 234,
+							"height": 156,
+							"provider_metadata": {
+								"public_id": "thumbnail_pexels_polina_zimmerman_3747246_a509f43b4d",
+								"resource_type": "image"
+							}
+						}
+					},
+					"hash": "pexels_polina_zimmerman_3747246_a509f43b4d",
+					"ext": ".jpg",
+					"mime": "image/jpeg",
+					"size": 96.45,
+					"url": "https://res.cloudinary.com/dslxto7hl/image/upload/v1705348817/pexels_polina_zimmerman_3747246_a509f43b4d.jpg",
+					"previewUrl": null,
+					"provider": "cloudinary",
+					"provider_metadata": {
+						"public_id": "pexels_polina_zimmerman_3747246_a509f43b4d",
+						"resource_type": "image"
+					},
+					"createdAt": "2024-01-15T20:00:19.446Z",
+					"updatedAt": "2024-01-15T20:00:19.446Z"
+				}
+			}
+		},
+		"tags": {
+			"data": [
+				{
+					"id": 13,
+					"attributes": {
+						"name": "אמא",
+						"createdAt": "2023-03-04T18:31:03.142Z",
+						"updatedAt": "2023-03-04T18:31:04.938Z",
+						"publishedAt": "2023-03-04T18:31:04.933Z"
+					}
+				},
+				{
+					"id": 18,
+					"attributes": {
+						"name": "כתיבה",
+						"createdAt": "2023-03-04T19:15:07.163Z",
+						"updatedAt": "2023-03-04T19:15:38.435Z",
+						"publishedAt": "2023-03-04T19:15:09.482Z"
+					}
+				},
+				{
+					"id": 16,
+					"attributes": {
+						"name": "שינויים",
+						"createdAt": "2023-03-04T19:00:48.860Z",
+						"updatedAt": "2023-03-04T19:01:22.927Z",
+						"publishedAt": "2023-03-04T19:00:50.903Z"
+					}
+				}
+			]
+		}
+	}
+]

@@ -2,7 +2,7 @@
 
 > Workspace rules (the workspace `AGENTS.md`, loaded via the parent `CLAUDE.md`) apply. This file adds what's specific to this project and wins on conflict.
 
-**Stack:** Eleventy 1 (Nunjucks) · Sass partials + CSS custom properties · Nunjucks pages + i18n JSON, blog posts from Strapi (`STRAPI_ROOT_URL`) · deployed to Netlify
+**Stack:** Eleventy 1 (Nunjucks) · Sass partials + CSS custom properties · Nunjucks pages + i18n JSON, blog posts frozen in `src/_data/posts.json` (old Strapi retired) · deployed to Netlify
 
 ## Commands
 - pm: `npm`
